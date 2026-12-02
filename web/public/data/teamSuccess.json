@@ -1788,9 +1788,9 @@
       "winrate": 0.5577
     },
     "last_2y": {
-      "successScore": 42.07,
-      "games": 484,
-      "winrate": 0.5785
+      "successScore": 41.86,
+      "games": 478,
+      "winrate": 0.5753
     },
     "last_5y": {
       "successScore": 42.98,
@@ -1822,9 +1822,9 @@
       "winrate": 0.4789
     },
     "last_2y": {
-      "successScore": 36.42,
-      "games": 390,
-      "winrate": 0.5
+      "successScore": 36.61,
+      "games": 388,
+      "winrate": 0.5026
     },
     "last_5y": {
       "successScore": 38.92,
@@ -1851,9 +1851,9 @@
       "winrate": 0.6027
     },
     "last_2y": {
-      "successScore": 41.33,
-      "games": 414,
-      "winrate": 0.5797
+      "successScore": 41.42,
+      "games": 408,
+      "winrate": 0.5809
     },
     "last_5y": {
       "successScore": 44.1,
@@ -2391,9 +2391,9 @@
       "winrate": 0.5988
     },
     "last_2y": {
-      "successScore": 47.69,
-      "games": 403,
-      "winrate": 0.6526
+      "successScore": 47.94,
+      "games": 401,
+      "winrate": 0.6559
     },
     "last_5y": {
       "successScore": 47.11,

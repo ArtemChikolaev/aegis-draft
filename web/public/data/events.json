@@ -609,7 +609,6 @@
     "startDate": "2024-11-26",
     "endDate": "2024-12-01",
     "formats": [
-      "last_2y",
       "last_5y"
     ]
   },
