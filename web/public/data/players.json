@@ -101,7 +101,7 @@
       {
         "teamId": 9467224,
         "teamName": "Aurora Gaming",
-        "games": 47
+        "games": 50
       }
     ]
   },
@@ -242,7 +242,7 @@
       {
         "teamId": 9691969,
         "teamName": "Team Nemesis",
-        "games": 47
+        "games": 50
       },
       {
         "teamId": 10207983,
@@ -280,7 +280,7 @@
       {
         "teamId": 2586976,
         "teamName": "OG",
-        "games": 149
+        "games": 151
       },
       {
         "teamId": 3586078,
@@ -608,6 +608,11 @@
         "teamId": 10292107,
         "teamName": "Astra Invicta",
         "games": 6
+      },
+      {
+        "teamId": 10331884,
+        "teamName": "Froglings",
+        "games": 3
       }
     ]
   },
@@ -1216,7 +1221,7 @@
       {
         "teamId": 15,
         "teamName": "LGD Gaming",
-        "games": 44
+        "games": 47
       },
       {
         "teamId": 142,
@@ -1402,7 +1407,7 @@
       {
         "teamId": 9823272,
         "teamName": "Team Yandex",
-        "games": 272
+        "games": 274
       }
     ]
   },
@@ -1719,7 +1724,7 @@
       {
         "teamId": 9824702,
         "teamName": "PARIVISION",
-        "games": 107
+        "games": 109
       }
     ]
   },
@@ -1781,6 +1786,11 @@
         "teamId": 9530947,
         "teamName": "Palianytsia",
         "games": 14
+      },
+      {
+        "teamId": 9928636,
+        "teamName": "Team Lynx",
+        "games": 2
       }
     ]
   },
@@ -1828,7 +1838,7 @@
       {
         "teamId": 15,
         "teamName": "LGD Gaming",
-        "games": 44
+        "games": 47
       },
       {
         "teamId": 39,
@@ -2028,7 +2038,7 @@
       {
         "teamId": 7119388,
         "teamName": "Team Spirit",
-        "games": 778
+        "games": 780
       },
       {
         "teamId": 8125535,
@@ -2091,7 +2101,7 @@
       {
         "teamId": 9824702,
         "teamName": "PARIVISION",
-        "games": 107
+        "games": 109
       }
     ]
   },
@@ -2860,6 +2870,11 @@
         "teamId": 9256405,
         "teamName": "Level UP esports",
         "games": 14
+      },
+      {
+        "teamId": 10282069,
+        "teamName": "CyberHero",
+        "games": 2
       }
     ]
   },
@@ -3318,7 +3333,7 @@
       {
         "teamId": 10291652,
         "teamName": "LEGION",
-        "games": 5
+        "games": 7
       }
     ]
   },
@@ -3432,7 +3447,7 @@
       {
         "teamId": 9640842,
         "teamName": "Team Tidebound",
-        "games": 155
+        "games": 157
       }
     ]
   },
@@ -3559,7 +3574,7 @@
       {
         "teamId": 15,
         "teamName": "LGD Gaming",
-        "games": 44
+        "games": 47
       },
       {
         "teamId": 39,
@@ -4500,6 +4515,11 @@
         "teamId": 9895247,
         "teamName": "Rune Eaters",
         "games": 6
+      },
+      {
+        "teamId": 10251974,
+        "teamName": "Inner Circle x Insanity",
+        "games": 2
       }
     ]
   },
@@ -4695,7 +4715,7 @@
       {
         "teamId": 10291652,
         "teamName": "LEGION",
-        "games": 5
+        "games": 7
       }
     ]
   },
@@ -4903,6 +4923,11 @@
         "teamId": 10207962,
         "teamName": "Midas Club",
         "games": 5
+      },
+      {
+        "teamId": 10348482,
+        "teamName": "RISE",
+        "games": 3
       }
     ]
   },
@@ -5201,6 +5226,11 @@
         "games": 7
       },
       {
+        "teamId": 10020555,
+        "teamName": "PlayTime",
+        "games": 3
+      },
+      {
         "teamId": 10250936,
         "games": 10
       }
@@ -5267,6 +5297,11 @@
         "teamId": 10019843,
         "teamName": "Inner Circle x Insanity",
         "games": 10
+      },
+      {
+        "teamId": 10251974,
+        "teamName": "Inner Circle x Insanity",
+        "games": 2
       }
     ]
   },
@@ -6008,6 +6043,11 @@
     ],
     "teams": [
       {
+        "teamId": 2576071,
+        "teamName": "Yellow Submarine",
+        "games": 2
+      },
+      {
         "teamId": 8599101,
         "teamName": "Gaimin Gladiators",
         "games": 2
@@ -6420,6 +6460,11 @@
         "teamId": 10020555,
         "teamName": "PlayTime",
         "games": 3
+      },
+      {
+        "teamId": 10149530,
+        "teamName": "HULIGANI",
+        "games": 2
       },
       {
         "teamId": 10208002,
@@ -6867,6 +6912,11 @@
         "games": 44
       },
       {
+        "teamId": 9928636,
+        "teamName": "Team Lynx",
+        "games": 2
+      },
+      {
         "teamId": 10208002,
         "teamName": "enjoy",
         "games": 4
@@ -7058,6 +7108,11 @@
         "teamId": 10292107,
         "teamName": "Astra Invicta",
         "games": 6
+      },
+      {
+        "teamId": 10331884,
+        "teamName": "Froglings",
+        "games": 3
       }
     ]
   },
@@ -7218,7 +7273,7 @@
       {
         "teamId": 9467224,
         "teamName": "Aurora Gaming",
-        "games": 251
+        "games": 254
       },
       {
         "teamId": 9766941,
@@ -7694,7 +7749,7 @@
       {
         "teamId": 36,
         "teamName": "Natus Vincere",
-        "games": 157
+        "games": 159
       },
       {
         "teamId": 9017006,
@@ -8534,7 +8589,7 @@
       {
         "teamId": 10182357,
         "teamName": "1win",
-        "games": 62
+        "games": 65
       }
     ]
   },
@@ -8576,7 +8631,7 @@
       {
         "teamId": 8261500,
         "teamName": "Xtreme Gaming",
-        "games": 401
+        "games": 404
       },
       {
         "teamId": 8574561,
@@ -8801,6 +8856,11 @@
         "teamId": 8261500,
         "teamName": "Xtreme Gaming",
         "games": 92
+      },
+      {
+        "teamId": 9640842,
+        "teamName": "Team Tidebound",
+        "games": 2
       }
     ]
   },
@@ -8875,7 +8935,7 @@
       {
         "teamId": 15,
         "teamName": "LGD Gaming",
-        "games": 44
+        "games": 47
       },
       {
         "teamId": 39,
@@ -9241,6 +9301,11 @@
         "teamId": 9351740,
         "teamName": "Yakult Brothers",
         "games": 28
+      },
+      {
+        "teamId": 9640842,
+        "teamName": "Team Tidebound",
+        "games": 2
       }
     ]
   },
@@ -9292,7 +9357,7 @@
       {
         "teamId": 10149530,
         "teamName": "HULIGANI",
-        "games": 10
+        "games": 12
       },
       {
         "teamId": 10182299,
@@ -9451,6 +9516,11 @@
         "teamId": 10208008,
         "teamName": "REKONIX",
         "games": 8
+      },
+      {
+        "teamId": 10331884,
+        "teamName": "Froglings",
+        "games": 3
       }
     ]
   },
@@ -9481,7 +9551,7 @@
       {
         "teamId": 7119388,
         "teamName": "Team Spirit",
-        "games": 41
+        "games": 43
       },
       {
         "teamId": 9247798,
@@ -9848,7 +9918,7 @@
       {
         "teamId": 5017210,
         "teamName": "Team Resilience",
-        "games": 16
+        "games": 19
       },
       {
         "teamId": 8261500,
@@ -9992,7 +10062,7 @@
       {
         "teamId": 8261500,
         "teamName": "Xtreme Gaming",
-        "games": 32
+        "games": 35
       },
       {
         "teamId": 9338413,
@@ -10117,6 +10187,21 @@
         "teamId": 9691969,
         "teamName": "Team Nemesis",
         "games": 7
+      }
+    ]
+  },
+  "148612029": {
+    "accountId": 148612029,
+    "nickname": "htiviy_vladik",
+    "primaryRole": "offlane",
+    "rolesPlayed": [
+      "offlane"
+    ],
+    "teams": [
+      {
+        "teamId": 9928636,
+        "teamName": "Team Lynx",
+        "games": 2
       }
     ]
   },
@@ -10493,7 +10578,7 @@
       {
         "teamId": 9691969,
         "teamName": "Team Nemesis",
-        "games": 48
+        "games": 51
       },
       {
         "teamId": 9766941,
@@ -10526,7 +10611,7 @@
       {
         "teamId": 2163,
         "teamName": "Team Liquid",
-        "games": 1088
+        "games": 1090
       },
       {
         "teamId": 111474,
@@ -10702,7 +10787,7 @@
       {
         "teamId": 9964962,
         "teamName": "GamerLegion",
-        "games": 160
+        "games": 163
       }
     ]
   },
@@ -10944,6 +11029,11 @@
         "teamId": 9467430,
         "teamName": "Blacklist International",
         "games": 24
+      },
+      {
+        "teamId": 10348482,
+        "teamName": "RISE",
+        "games": 3
       }
     ]
   },
@@ -11141,7 +11231,7 @@
       {
         "teamId": 8261500,
         "teamName": "Xtreme Gaming",
-        "games": 347
+        "games": 350
       },
       {
         "teamId": 8574561,
@@ -11455,7 +11545,7 @@
       {
         "teamId": 9964962,
         "teamName": "GamerLegion",
-        "games": 160
+        "games": 163
       }
     ]
   },
@@ -11548,7 +11638,7 @@
       {
         "teamId": 9824702,
         "teamName": "PARIVISION",
-        "games": 107
+        "games": 109
       }
     ]
   },
@@ -11846,7 +11936,7 @@
       {
         "teamId": 2163,
         "teamName": "Team Liquid",
-        "games": 292
+        "games": 294
       },
       {
         "teamId": 8261818,
@@ -11911,7 +12001,7 @@
       {
         "teamId": 10331139,
         "teamName": "DO KONCA",
-        "games": 7
+        "games": 9
       }
     ]
   },
@@ -12204,6 +12294,11 @@
         "teamId": 10207957,
         "teamName": "Yellow Submarine",
         "games": 6
+      },
+      {
+        "teamId": 10282069,
+        "teamName": "CyberHero",
+        "games": 2
       }
     ]
   },
@@ -12453,7 +12548,7 @@
       {
         "teamId": 5017210,
         "teamName": "Team Resilience",
-        "games": 16
+        "games": 19
       },
       {
         "teamId": 9080405,
@@ -12540,7 +12635,7 @@
       {
         "teamId": 9823272,
         "teamName": "Team Yandex",
-        "games": 284
+        "games": 286
       }
     ]
   },
@@ -12617,7 +12712,7 @@
       {
         "teamId": 10331139,
         "teamName": "DO KONCA",
-        "games": 7
+        "games": 9
       }
     ]
   },
@@ -12877,7 +12972,7 @@
       {
         "teamId": 9640842,
         "teamName": "Team Tidebound",
-        "games": 133
+        "games": 135
       },
       {
         "teamId": 10208071,
@@ -13068,7 +13163,7 @@
       {
         "teamId": 9964962,
         "teamName": "GamerLegion",
-        "games": 21
+        "games": 24
       },
       {
         "teamId": 10020555,
@@ -13511,7 +13606,7 @@
       {
         "teamId": 2586976,
         "teamName": "OG",
-        "games": 22
+        "games": 24
       },
       {
         "teamId": 7554697,
@@ -13909,7 +14004,7 @@
       {
         "teamId": 9823272,
         "teamName": "Team Yandex",
-        "games": 55
+        "games": 57
       }
     ]
   },
@@ -14130,7 +14225,7 @@
       {
         "teamId": 36,
         "teamName": "Natus Vincere",
-        "games": 157
+        "games": 159
       },
       {
         "teamId": 9017006,
@@ -14326,6 +14421,21 @@
         "teamId": 10208608,
         "teamName": "Pibbles Corp.",
         "games": 6
+      }
+    ]
+  },
+  "187123736": {
+    "accountId": 187123736,
+    "nickname": "Norma",
+    "primaryRole": "offlane",
+    "rolesPlayed": [
+      "offlane"
+    ],
+    "teams": [
+      {
+        "teamId": 10251974,
+        "teamName": "Inner Circle x Insanity",
+        "games": 2
       }
     ]
   },
@@ -14596,7 +14706,7 @@
       {
         "teamId": 9964962,
         "teamName": "GamerLegion",
-        "games": 160
+        "games": 163
       }
     ]
   },
@@ -14915,7 +15025,7 @@
       {
         "teamId": 9824702,
         "teamName": "PARIVISION",
-        "games": 62
+        "games": 64
       }
     ]
   },
@@ -14971,6 +15081,11 @@
         "teamId": 9256405,
         "teamName": "Level UP esports",
         "games": 14
+      },
+      {
+        "teamId": 10282069,
+        "teamName": "CyberHero",
+        "games": 2
       }
     ]
   },
@@ -15054,7 +15169,7 @@
       {
         "teamId": 10331139,
         "teamName": "DO KONCA",
-        "games": 7
+        "games": 9
       }
     ]
   },
@@ -15472,7 +15587,7 @@
       {
         "teamId": 10291652,
         "teamName": "LEGION",
-        "games": 5
+        "games": 7
       }
     ]
   },
@@ -15571,6 +15686,11 @@
         "teamId": 9758040,
         "teamName": "Runa Team",
         "games": 59
+      },
+      {
+        "teamId": 10149530,
+        "teamName": "HULIGANI",
+        "games": 2
       }
     ]
   },
@@ -15664,6 +15784,11 @@
         "teamId": 10261180,
         "teamName": "Conventus Stellarum",
         "games": 14
+      },
+      {
+        "teamId": 10348482,
+        "teamName": "RISE",
+        "games": 3
       }
     ]
   },
@@ -15706,7 +15831,7 @@
       {
         "teamId": 8261500,
         "teamName": "Xtreme Gaming",
-        "games": 32
+        "games": 35
       },
       {
         "teamId": 9351740,
@@ -16108,7 +16233,7 @@
       {
         "teamId": 10291652,
         "teamName": "LEGION",
-        "games": 5
+        "games": 7
       }
     ]
   },
@@ -16123,7 +16248,7 @@
       {
         "teamId": 7119388,
         "teamName": "Team Spirit",
-        "games": 109
+        "games": 111
       },
       {
         "teamId": 8376696,
@@ -16163,7 +16288,7 @@
       {
         "teamId": 9691969,
         "teamName": "Team Nemesis",
-        "games": 14
+        "games": 17
       }
     ]
   },
@@ -16508,6 +16633,11 @@
         "teamId": 9895247,
         "teamName": "Rune Eaters",
         "games": 6
+      },
+      {
+        "teamId": 10251974,
+        "teamName": "Inner Circle x Insanity",
+        "games": 2
       }
     ]
   },
@@ -17077,7 +17207,7 @@
       {
         "teamId": 5017210,
         "teamName": "Team Resilience",
-        "games": 16
+        "games": 19
       },
       {
         "teamId": 7267298,
@@ -17199,7 +17329,7 @@
       {
         "teamId": 10020555,
         "teamName": "PlayTime",
-        "games": 27
+        "games": 30
       },
       {
         "teamId": 10108947,
@@ -17265,7 +17395,7 @@
       {
         "teamId": 9467224,
         "teamName": "Aurora Gaming",
-        "games": 445
+        "games": 448
       }
     ]
   },
@@ -17393,6 +17523,11 @@
         "teamId": 10033620,
         "teamName": "StrongBoys",
         "games": 17
+      },
+      {
+        "teamId": 10331884,
+        "teamName": "Froglings",
+        "games": 3
       }
     ]
   },
@@ -17675,6 +17810,11 @@
         "teamId": 9530947,
         "teamName": "Palianytsia",
         "games": 14
+      },
+      {
+        "teamId": 9928636,
+        "teamName": "Team Lynx",
+        "games": 2
       }
     ]
   },
@@ -17775,6 +17915,36 @@
       }
     ]
   },
+  "292829433": {
+    "accountId": 292829433,
+    "nickname": "wota2",
+    "primaryRole": "offlane",
+    "rolesPlayed": [
+      "offlane"
+    ],
+    "teams": [
+      {
+        "teamId": 5994455,
+        "teamName": "Team Orca",
+        "games": 0
+      },
+      {
+        "teamId": 7623629,
+        "teamName": "ARMY GENIUSES",
+        "games": 0
+      },
+      {
+        "teamId": 8261554,
+        "teamName": "Army Geniuses Mansion ",
+        "games": 0
+      },
+      {
+        "teamId": 10348482,
+        "teamName": "RISE",
+        "games": 3
+      }
+    ]
+  },
   "292921272": {
     "accountId": 292921272,
     "nickname": "Wisper",
@@ -17789,7 +17959,7 @@
       {
         "teamId": 2163,
         "teamName": "Team Liquid",
-        "games": 30
+        "games": 32
       },
       {
         "teamId": 486667,
@@ -18126,7 +18296,7 @@
       {
         "teamId": 9467224,
         "teamName": "Aurora Gaming",
-        "games": 209
+        "games": 212
       },
       {
         "teamId": 9766941,
@@ -18396,7 +18566,7 @@
       {
         "teamId": 9823272,
         "teamName": "Team Yandex",
-        "games": 315
+        "games": 317
       }
     ]
   },
@@ -18442,7 +18612,7 @@
       {
         "teamId": 5017210,
         "teamName": "Team Resilience",
-        "games": 16
+        "games": 19
       },
       {
         "teamId": 9640842,
@@ -18538,7 +18708,7 @@
       {
         "teamId": 10331139,
         "teamName": "DO KONCA",
-        "games": 7
+        "games": 9
       }
     ]
   },
@@ -18699,7 +18869,7 @@
       {
         "teamId": 9467224,
         "teamName": "Aurora Gaming",
-        "games": 251
+        "games": 254
       }
     ]
   },
@@ -18741,7 +18911,7 @@
       {
         "teamId": 9640842,
         "teamName": "Team Tidebound",
-        "games": 155
+        "games": 157
       }
     ]
   },
@@ -18763,7 +18933,7 @@
       {
         "teamId": 7119388,
         "teamName": "Team Spirit",
-        "games": 928
+        "games": 930
       },
       {
         "teamId": 7654561,
@@ -18952,6 +19122,11 @@
         "teamId": 10207961,
         "teamName": "Rune Eaters",
         "games": 12
+      },
+      {
+        "teamId": 10331884,
+        "teamName": "Froglings",
+        "games": 3
       }
     ]
   },
@@ -19009,6 +19184,21 @@
         "teamId": 10207960,
         "teamName": "Execration",
         "games": 5
+      }
+    ]
+  },
+  "331711578": {
+    "accountId": 331711578,
+    "nickname": "elmo^^",
+    "primaryRole": "offlane",
+    "rolesPlayed": [
+      "offlane"
+    ],
+    "teams": [
+      {
+        "teamId": 10149530,
+        "teamName": "HULIGANI",
+        "games": 2
       }
     ]
   },
@@ -19076,7 +19266,7 @@
       {
         "teamId": 10182357,
         "teamName": "1win",
-        "games": 44
+        "games": 47
       }
     ]
   },
@@ -19112,7 +19302,7 @@
       {
         "teamId": 2576071,
         "teamName": "Yellow Submarine",
-        "games": 8
+        "games": 10
       },
       {
         "teamId": 9303383,
@@ -19288,6 +19478,11 @@
         "teamId": 9256405,
         "teamName": "Level UP esports",
         "games": 14
+      },
+      {
+        "teamId": 10282069,
+        "teamName": "CyberHero",
+        "games": 2
       }
     ]
   },
@@ -19339,7 +19534,7 @@
       {
         "teamId": 9691969,
         "teamName": "Team Nemesis",
-        "games": 48
+        "games": 51
       },
       {
         "teamId": 10081680,
@@ -19350,6 +19545,21 @@
         "teamId": 10208003,
         "teamName": "GLYPH",
         "games": 7
+      }
+    ]
+  },
+  "343909498": {
+    "accountId": 343909498,
+    "nickname": "Hyuga",
+    "primaryRole": "support",
+    "rolesPlayed": [
+      "support"
+    ],
+    "teams": [
+      {
+        "teamId": 10251974,
+        "teamName": "Inner Circle x Insanity",
+        "games": 2
       }
     ]
   },
@@ -19501,7 +19711,7 @@
       {
         "teamId": 10182357,
         "teamName": "1win",
-        "games": 62
+        "games": 65
       }
     ]
   },
@@ -19625,6 +19835,11 @@
         "teamId": 9928403,
         "teamName": "Team Cobra",
         "games": 9
+      },
+      {
+        "teamId": 10020555,
+        "teamName": "PlayTime",
+        "games": 3
       },
       {
         "teamId": 10208035,
@@ -19867,7 +20082,7 @@
       {
         "teamId": 2586976,
         "teamName": "OG",
-        "games": 149
+        "games": 151
       },
       {
         "teamId": 6187657,
@@ -19990,7 +20205,7 @@
       {
         "teamId": 15,
         "teamName": "LGD Gaming",
-        "games": 44
+        "games": 47
       },
       {
         "teamId": 67,
@@ -20364,6 +20579,11 @@
         "teamId": 9432799,
         "teamName": "Cuyes e-Sports",
         "games": 10
+      },
+      {
+        "teamId": 10020555,
+        "teamName": "PlayTime",
+        "games": 3
       }
     ]
   },
@@ -20602,6 +20822,21 @@
       }
     ]
   },
+  "391423488": {
+    "accountId": 391423488,
+    "nickname": "TK",
+    "primaryRole": "support",
+    "rolesPlayed": [
+      "support"
+    ],
+    "teams": [
+      {
+        "teamId": 5017210,
+        "teamName": "Team Resilience",
+        "games": 3
+      }
+    ]
+  },
   "3916428": {
     "accountId": 3916428,
     "nickname": "pasta enjoyer",
@@ -20748,7 +20983,7 @@
       {
         "teamId": 9691969,
         "teamName": "Team Nemesis",
-        "games": 32
+        "games": 35
       },
       {
         "teamId": 10081680,
@@ -20811,6 +21046,11 @@
         "teamId": 7119077,
         "teamName": "Hokori",
         "games": 8
+      },
+      {
+        "teamId": 10020555,
+        "teamName": "PlayTime",
+        "games": 3
       }
     ]
   },
@@ -21001,7 +21241,7 @@
       {
         "teamId": 2586976,
         "teamName": "OG",
-        "games": 22
+        "games": 24
       },
       {
         "teamId": 9255039,
@@ -21141,6 +21381,36 @@
         "teamId": 7391077,
         "teamName": "Thunder Awaken",
         "games": 39
+      }
+    ]
+  },
+  "40805086": {
+    "accountId": 40805086,
+    "nickname": "mellojul",
+    "primaryRole": "mid",
+    "rolesPlayed": [
+      "mid"
+    ],
+    "teams": [
+      {
+        "teamId": 5014799,
+        "teamName": "Nemiga Gaming",
+        "games": 0
+      },
+      {
+        "teamId": 7118032,
+        "teamName": "Winstrike Team",
+        "games": 0
+      },
+      {
+        "teamId": 7542148,
+        "teamName": " EXTREMUM",
+        "games": 0
+      },
+      {
+        "teamId": 9928636,
+        "teamName": "Team Lynx",
+        "games": 2
       }
     ]
   },
@@ -21432,6 +21702,11 @@
       "safelane"
     ],
     "teams": [
+      {
+        "teamId": 2576071,
+        "teamName": "Yellow Submarine",
+        "games": 2
+      },
       {
         "teamId": 7554697,
         "teamName": "Nigma Galaxy",
@@ -22975,7 +23250,7 @@
       {
         "teamId": 9824702,
         "teamName": "PARIVISION",
-        "games": 107
+        "games": 109
       }
     ]
   },
@@ -23209,7 +23484,7 @@
       {
         "teamId": 2163,
         "teamName": "Team Liquid",
-        "games": 1078
+        "games": 1080
       },
       {
         "teamId": 111474,
@@ -23647,7 +23922,7 @@
       {
         "teamId": 36,
         "teamName": "Natus Vincere",
-        "games": 176
+        "games": 178
       },
       {
         "teamId": 9017006,
@@ -23762,7 +24037,7 @@
       {
         "teamId": 7119388,
         "teamName": "Team Spirit",
-        "games": 510
+        "games": 512
       }
     ]
   },
@@ -24167,7 +24442,7 @@
       {
         "teamId": 10331139,
         "teamName": "DO KONCA",
-        "games": 7
+        "games": 9
       }
     ]
   },
@@ -24249,7 +24524,7 @@
       {
         "teamId": 2576071,
         "teamName": "Yellow Submarine",
-        "games": 1
+        "games": 3
       },
       {
         "teamId": 9872558,
@@ -24369,7 +24644,7 @@
       {
         "teamId": 10182357,
         "teamName": "1win",
-        "games": 62
+        "games": 65
       }
     ]
   },
@@ -26615,7 +26890,7 @@
       {
         "teamId": 10291652,
         "teamName": "LEGION",
-        "games": 5
+        "games": 7
       }
     ]
   },
@@ -27921,7 +28196,7 @@
       {
         "teamId": 2163,
         "teamName": "Team Liquid",
-        "games": 22
+        "games": 24
       },
       {
         "teamId": 8261234,
@@ -28055,7 +28330,7 @@
       {
         "teamId": 8261500,
         "teamName": "Xtreme Gaming",
-        "games": 574
+        "games": 577
       },
       {
         "teamId": 9351740,
@@ -28317,7 +28592,7 @@
       {
         "teamId": 9964962,
         "teamName": "GamerLegion",
-        "games": 160
+        "games": 163
       }
     ]
   },
@@ -29155,7 +29430,7 @@
       {
         "teamId": 36,
         "teamName": "Natus Vincere",
-        "games": 71
+        "games": 73
       },
       {
         "teamId": 2586976,
@@ -29278,6 +29553,11 @@
       "offlane"
     ],
     "teams": [
+      {
+        "teamId": 2576071,
+        "teamName": "Yellow Submarine",
+        "games": 2
+      },
       {
         "teamId": 7282498,
         "teamName": "Team Blacer",
@@ -29607,6 +29887,11 @@
         "teamId": 9303383,
         "teamName": "L1GA TEAM",
         "games": 13
+      },
+      {
+        "teamId": 10282069,
+        "teamName": "CyberHero",
+        "games": 2
       }
     ]
   },
@@ -29847,7 +30132,7 @@
       {
         "teamId": 10182357,
         "teamName": "1win",
-        "games": 62
+        "games": 65
       }
     ]
   },
@@ -29929,7 +30214,7 @@
       {
         "teamId": 9823272,
         "teamName": "Team Yandex",
-        "games": 284
+        "games": 286
       }
     ]
   },
@@ -30159,7 +30444,7 @@
       {
         "teamId": 2586976,
         "teamName": "OG",
-        "games": 124
+        "games": 126
       },
       {
         "teamId": 5011202,
@@ -30341,6 +30626,11 @@
         "teamId": 10208071,
         "teamName": "Xtreme Gaming",
         "games": 8
+      },
+      {
+        "teamId": 10348482,
+        "teamName": "RISE",
+        "games": 3
       }
     ]
   },
@@ -30651,7 +30941,7 @@
       {
         "teamId": 36,
         "teamName": "Natus Vincere",
-        "games": 157
+        "games": 159
       },
       {
         "teamId": 9017006,
@@ -30827,6 +31117,11 @@
         "teamId": 9823272,
         "teamName": "Team Yandex",
         "games": 31
+      },
+      {
+        "teamId": 10149530,
+        "teamName": "HULIGANI",
+        "games": 2
       },
       {
         "teamId": 10207961,

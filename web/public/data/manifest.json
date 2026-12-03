@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "ratingModelVersion": "v1.13.0",
-  "builtAt": "2026-12-02T01:37:06Z",
-  "dataHash": "sha256:58b3d76894509246e2803d088d918f47dd4230e200759531b7c59876bb7c453a",
+  "builtAt": "2026-12-03T06:35:48Z",
+  "dataHash": "sha256:c3a552c78cb5ed3eddfe281ab29aeb1ea469f19eee425d4d62df56bc1154aeb8",
   "source": {
     "opendota": "OpenDota API — https://www.opendota.com",
     "liquipedia": "placements/призовые/ростеры — deferred (нет доступа Liquipedia)"
@@ -14,9 +14,9 @@
     "valve_legacy"
   ],
   "counts": {
-    "events": 90,
+    "events": 91,
     "heroes": 127,
-    "packs": 1238,
-    "players": 735
+    "packs": 1261,
+    "players": 742
   }
 }
