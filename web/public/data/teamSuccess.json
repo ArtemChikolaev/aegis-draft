@@ -69,19 +69,19 @@
   },
   "10020555": {
     "last_1y": {
-      "successScore": 30.7,
-      "games": 47,
-      "winrate": 0.4255
+      "successScore": 29.66,
+      "games": 49,
+      "winrate": 0.4082
     },
     "last_2y": {
-      "successScore": 30.7,
-      "games": 47,
-      "winrate": 0.4255
+      "successScore": 29.66,
+      "games": 49,
+      "winrate": 0.4082
     },
     "last_5y": {
-      "successScore": 30.7,
-      "games": 47,
-      "winrate": 0.4255
+      "successScore": 29.66,
+      "games": 49,
+      "winrate": 0.4082
     }
   },
   "10028038": {
@@ -210,19 +210,19 @@
   },
   "10149530": {
     "last_1y": {
-      "successScore": 30.72,
-      "games": 16,
-      "winrate": 0.25
+      "successScore": 34.05,
+      "games": 18,
+      "winrate": 0.3333
     },
     "last_2y": {
-      "successScore": 30.72,
-      "games": 16,
-      "winrate": 0.25
+      "successScore": 34.05,
+      "games": 18,
+      "winrate": 0.3333
     },
     "last_5y": {
-      "successScore": 30.72,
-      "games": 16,
-      "winrate": 0.25
+      "successScore": 34.05,
+      "games": 18,
+      "winrate": 0.3333
     },
     "valve_legacy": {
       "successScore": 35,
@@ -327,19 +327,19 @@
   },
   "10182357": {
     "last_1y": {
-      "successScore": 38.5,
-      "games": 70,
-      "winrate": 0.5571
+      "successScore": 38.8,
+      "games": 73,
+      "winrate": 0.5616
     },
     "last_2y": {
-      "successScore": 38.5,
-      "games": 70,
-      "winrate": 0.5571
+      "successScore": 38.8,
+      "games": 73,
+      "winrate": 0.5616
     },
     "last_5y": {
-      "successScore": 38.5,
-      "games": 70,
-      "winrate": 0.5571
+      "successScore": 38.8,
+      "games": 73,
+      "winrate": 0.5616
     }
   },
   "10207957": {
@@ -616,19 +616,19 @@
   },
   "10251974": {
     "last_1y": {
-      "successScore": 28.82,
-      "games": 7,
-      "winrate": 0.2857
+      "successScore": 25.79,
+      "games": 9,
+      "winrate": 0.2222
     },
     "last_2y": {
-      "successScore": 28.82,
-      "games": 7,
-      "winrate": 0.2857
+      "successScore": 25.79,
+      "games": 9,
+      "winrate": 0.2222
     },
     "last_5y": {
-      "successScore": 28.82,
-      "games": 7,
-      "winrate": 0.2857
+      "successScore": 25.79,
+      "games": 9,
+      "winrate": 0.2222
     }
   },
   "10261180": {
@@ -650,36 +650,36 @@
   },
   "10282069": {
     "last_1y": {
-      "successScore": 28.82,
-      "games": 7,
-      "winrate": 0.2857
+      "successScore": 31.5,
+      "games": 10,
+      "winrate": 0.4
     },
     "last_2y": {
-      "successScore": 28.82,
-      "games": 7,
-      "winrate": 0.2857
+      "successScore": 31.5,
+      "games": 10,
+      "winrate": 0.4
     },
     "last_5y": {
-      "successScore": 28.82,
-      "games": 7,
-      "winrate": 0.2857
+      "successScore": 31.5,
+      "games": 10,
+      "winrate": 0.4
     }
   },
   "10291652": {
     "last_1y": {
-      "successScore": 31.82,
-      "games": 12,
-      "winrate": 0.4167
+      "successScore": 29.17,
+      "games": 14,
+      "winrate": 0.3571
     },
     "last_2y": {
-      "successScore": 31.82,
-      "games": 12,
-      "winrate": 0.4167
+      "successScore": 29.17,
+      "games": 14,
+      "winrate": 0.3571
     },
     "last_5y": {
-      "successScore": 31.82,
-      "games": 12,
-      "winrate": 0.4167
+      "successScore": 29.17,
+      "games": 14,
+      "winrate": 0.3571
     }
   },
   "10292107": {
@@ -701,53 +701,53 @@
   },
   "10331139": {
     "last_1y": {
-      "successScore": 29.17,
-      "games": 14,
-      "winrate": 0.3571
+      "successScore": 32.31,
+      "games": 16,
+      "winrate": 0.4375
     },
     "last_2y": {
-      "successScore": 29.17,
-      "games": 14,
-      "winrate": 0.3571
+      "successScore": 32.31,
+      "games": 16,
+      "winrate": 0.4375
     },
     "last_5y": {
-      "successScore": 29.17,
-      "games": 14,
-      "winrate": 0.3571
+      "successScore": 32.31,
+      "games": 16,
+      "winrate": 0.4375
     }
   },
   "10331884": {
     "last_1y": {
-      "successScore": 27.22,
-      "games": 8,
-      "winrate": 0.25
+      "successScore": 26.67,
+      "games": 11,
+      "winrate": 0.2727
     },
     "last_2y": {
-      "successScore": 27.22,
-      "games": 8,
-      "winrate": 0.25
+      "successScore": 26.67,
+      "games": 11,
+      "winrate": 0.2727
     },
     "last_5y": {
-      "successScore": 27.22,
-      "games": 8,
-      "winrate": 0.25
+      "successScore": 26.67,
+      "games": 11,
+      "winrate": 0.2727
     }
   },
   "10348482": {
     "last_1y": {
-      "successScore": 31.11,
-      "games": 8,
-      "winrate": 0.375
+      "successScore": 28,
+      "games": 10,
+      "winrate": 0.3
     },
     "last_2y": {
-      "successScore": 31.11,
-      "games": 8,
-      "winrate": 0.375
+      "successScore": 28,
+      "games": 10,
+      "winrate": 0.3
     },
     "last_5y": {
-      "successScore": 31.11,
-      "games": 8,
-      "winrate": 0.375
+      "successScore": 28,
+      "games": 10,
+      "winrate": 0.3
     }
   },
   "1061269": {
@@ -818,19 +818,19 @@
   },
   "15": {
     "last_1y": {
-      "successScore": 32.74,
-      "games": 52,
-      "winrate": 0.4615
+      "successScore": 33.91,
+      "games": 54,
+      "winrate": 0.4815
     },
     "last_2y": {
-      "successScore": 32.74,
-      "games": 52,
-      "winrate": 0.4615
+      "successScore": 33.91,
+      "games": 54,
+      "winrate": 0.4815
     },
     "last_5y": {
-      "successScore": 46.29,
-      "games": 340,
-      "winrate": 0.5529
+      "successScore": 46.46,
+      "games": 342,
+      "winrate": 0.5556
     },
     "valve_legacy": {
       "successScore": 58.06,
@@ -920,19 +920,19 @@
   },
   "2163": {
     "last_1y": {
-      "successScore": 43.19,
-      "games": 247,
-      "winrate": 0.5992
+      "successScore": 43.41,
+      "games": 249,
+      "winrate": 0.6024
     },
     "last_2y": {
-      "successScore": 41.53,
-      "games": 545,
-      "winrate": 0.578
+      "successScore": 41.64,
+      "games": 547,
+      "winrate": 0.5795
     },
     "last_5y": {
-      "successScore": 44.35,
-      "games": 1073,
-      "winrate": 0.5778
+      "successScore": 44.4,
+      "games": 1075,
+      "winrate": 0.5786
     },
     "valve_legacy": {
       "successScore": 55.69,
@@ -970,19 +970,19 @@
   },
   "2576071": {
     "last_1y": {
-      "successScore": 29.62,
-      "games": 16,
-      "winrate": 0.375
+      "successScore": 28.97,
+      "games": 19,
+      "winrate": 0.3684
     },
     "last_2y": {
       "successScore": 23.33,
-      "games": 32,
-      "winrate": 0.2813
+      "games": 35,
+      "winrate": 0.2857
     },
     "last_5y": {
-      "successScore": 24.56,
-      "games": 47,
-      "winrate": 0.3191
+      "successScore": 24.5,
+      "games": 50,
+      "winrate": 0.32
     }
   },
   "2581813": {
@@ -994,19 +994,19 @@
   },
   "2586976": {
     "last_1y": {
-      "successScore": 32.06,
-      "games": 139,
-      "winrate": 0.4388
+      "successScore": 32.58,
+      "games": 141,
+      "winrate": 0.4468
     },
     "last_2y": {
-      "successScore": 28.99,
-      "games": 217,
-      "winrate": 0.4009
+      "successScore": 29.35,
+      "games": 219,
+      "winrate": 0.4064
     },
     "last_5y": {
-      "successScore": 36.96,
-      "games": 596,
-      "winrate": 0.4849
+      "successScore": 37.08,
+      "games": 598,
+      "winrate": 0.4866
     },
     "valve_legacy": {
       "successScore": 54.61,
@@ -1159,19 +1159,19 @@
   },
   "36": {
     "last_1y": {
-      "successScore": 36.87,
-      "games": 140,
-      "winrate": 0.5286
+      "successScore": 36.38,
+      "games": 142,
+      "winrate": 0.5211
     },
     "last_2y": {
-      "successScore": 35.62,
-      "games": 204,
-      "winrate": 0.4951
+      "successScore": 35.28,
+      "games": 206,
+      "winrate": 0.4903
     },
     "last_5y": {
-      "successScore": 35.45,
-      "games": 274,
-      "winrate": 0.4854
+      "successScore": 35.19,
+      "games": 276,
+      "winrate": 0.4819
     },
     "valve_legacy": {
       "successScore": 36.81,
@@ -1288,19 +1288,19 @@
   },
   "5017210": {
     "last_1y": {
-      "successScore": 40.78,
-      "games": 25,
-      "winrate": 0.44
+      "successScore": 38.98,
+      "games": 28,
+      "winrate": 0.4286
     },
     "last_2y": {
-      "successScore": 40.78,
-      "games": 25,
-      "winrate": 0.44
+      "successScore": 38.98,
+      "games": 28,
+      "winrate": 0.4286
     },
     "last_5y": {
-      "successScore": 40.78,
-      "games": 25,
-      "winrate": 0.44
+      "successScore": 38.98,
+      "games": 28,
+      "winrate": 0.4286
     },
     "valve_legacy": {
       "successScore": 50,
@@ -1544,19 +1544,19 @@
   },
   "7119388": {
     "last_1y": {
-      "successScore": 42.29,
-      "games": 239,
-      "winrate": 0.5774
+      "successScore": 41.94,
+      "games": 241,
+      "winrate": 0.5726
     },
     "last_2y": {
-      "successScore": 44.6,
-      "games": 468,
-      "winrate": 0.6154
+      "successScore": 44.4,
+      "games": 470,
+      "winrate": 0.6128
     },
     "last_5y": {
-      "successScore": 45.75,
-      "games": 943,
-      "winrate": 0.596
+      "successScore": 45.65,
+      "games": 945,
+      "winrate": 0.5947
     },
     "valve_legacy": {
       "successScore": 57.71,
@@ -1885,19 +1885,19 @@
   },
   "8261500": {
     "last_1y": {
-      "successScore": 34.82,
-      "games": 220,
-      "winrate": 0.4864
+      "successScore": 35.13,
+      "games": 222,
+      "winrate": 0.491
     },
     "last_2y": {
-      "successScore": 36.85,
-      "games": 395,
-      "winrate": 0.5063
+      "successScore": 37.02,
+      "games": 397,
+      "winrate": 0.5088
     },
     "last_5y": {
-      "successScore": 39.04,
-      "games": 674,
-      "winrate": 0.5312
+      "successScore": 39.13,
+      "games": 676,
+      "winrate": 0.5325
     },
     "valve_legacy": {
       "successScore": 51.85,
@@ -2380,19 +2380,19 @@
   },
   "9467224": {
     "last_1y": {
-      "successScore": 42.41,
-      "games": 275,
-      "winrate": 0.5964
+      "successScore": 42.11,
+      "games": 277,
+      "winrate": 0.5921
     },
     "last_2y": {
-      "successScore": 40.18,
-      "games": 458,
-      "winrate": 0.5611
+      "successScore": 40,
+      "games": 460,
+      "winrate": 0.5587
     },
     "last_5y": {
-      "successScore": 39.79,
-      "games": 506,
-      "winrate": 0.5494
+      "successScore": 39.63,
+      "games": 508,
+      "winrate": 0.5472
     },
     "valve_legacy": {
       "successScore": 47.17,
@@ -2546,19 +2546,19 @@
   },
   "9640842": {
     "last_1y": {
-      "successScore": 32.81,
-      "games": 22,
-      "winrate": 0.4545
+      "successScore": 30.88,
+      "games": 24,
+      "winrate": 0.4167
     },
     "last_2y": {
-      "successScore": 37.53,
-      "games": 163,
-      "winrate": 0.5153
+      "successScore": 37.08,
+      "games": 165,
+      "winrate": 0.5091
     },
     "last_5y": {
-      "successScore": 37.53,
-      "games": 163,
-      "winrate": 0.5153
+      "successScore": 37.08,
+      "games": 165,
+      "winrate": 0.5091
     },
     "valve_legacy": {
       "successScore": 50,
@@ -2609,19 +2609,19 @@
   },
   "9691969": {
     "last_1y": {
-      "successScore": 24.76,
-      "games": 72,
-      "winrate": 0.3333
+      "successScore": 25.83,
+      "games": 74,
+      "winrate": 0.3514
     },
     "last_2y": {
-      "successScore": 24.82,
-      "games": 82,
-      "winrate": 0.3171
+      "successScore": 25.83,
+      "games": 84,
+      "winrate": 0.3333
     },
     "last_5y": {
-      "successScore": 24.82,
-      "games": 82,
-      "winrate": 0.3171
+      "successScore": 25.83,
+      "games": 84,
+      "winrate": 0.3333
     },
     "valve_legacy": {
       "successScore": 35,
@@ -2720,19 +2720,19 @@
   },
   "9823272": {
     "last_1y": {
-      "successScore": 46.67,
-      "games": 258,
-      "winrate": 0.6434
+      "successScore": 46.85,
+      "games": 260,
+      "winrate": 0.6462
     },
     "last_2y": {
-      "successScore": 43.82,
-      "games": 321,
-      "winrate": 0.6075
+      "successScore": 43.98,
+      "games": 323,
+      "winrate": 0.6099
     },
     "last_5y": {
-      "successScore": 43.82,
-      "games": 321,
-      "winrate": 0.6075
+      "successScore": 43.98,
+      "games": 323,
+      "winrate": 0.6099
     },
     "valve_legacy": {
       "successScore": 51.35,
@@ -2742,19 +2742,19 @@
   },
   "9824702": {
     "last_1y": {
-      "successScore": 48.46,
-      "games": 68,
-      "winrate": 0.7206
+      "successScore": 47.53,
+      "games": 71,
+      "winrate": 0.7042
     },
     "last_2y": {
-      "successScore": 44.39,
-      "games": 113,
-      "winrate": 0.646
+      "successScore": 43.89,
+      "games": 116,
+      "winrate": 0.6379
     },
     "last_5y": {
-      "successScore": 44.39,
-      "games": 113,
-      "winrate": 0.646
+      "successScore": 43.89,
+      "games": 116,
+      "winrate": 0.6379
     }
   },
   "9828897": {
@@ -2880,36 +2880,36 @@
   },
   "9928636": {
     "last_1y": {
-      "successScore": 21.88,
-      "games": 6,
-      "winrate": 0
+      "successScore": 25.79,
+      "games": 9,
+      "winrate": 0.2222
     },
     "last_2y": {
-      "successScore": 21.88,
-      "games": 6,
-      "winrate": 0
+      "successScore": 25.79,
+      "games": 9,
+      "winrate": 0.2222
     },
     "last_5y": {
-      "successScore": 21.88,
-      "games": 6,
-      "winrate": 0
+      "successScore": 25.79,
+      "games": 9,
+      "winrate": 0.2222
     }
   },
   "9964962": {
     "last_1y": {
-      "successScore": 29.52,
-      "games": 155,
-      "winrate": 0.4
+      "successScore": 29.84,
+      "games": 158,
+      "winrate": 0.4051
     },
     "last_2y": {
-      "successScore": 29.5,
-      "games": 167,
-      "winrate": 0.4012
+      "successScore": 29.79,
+      "games": 170,
+      "winrate": 0.4059
     },
     "last_5y": {
-      "successScore": 29.5,
-      "games": 167,
-      "winrate": 0.4012
+      "successScore": 29.79,
+      "games": 170,
+      "winrate": 0.4059
     },
     "valve_legacy": {
       "successScore": 45.83,
