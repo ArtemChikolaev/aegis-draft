@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "ratingModelVersion": "v1.13.0",
-  "builtAt": "2026-12-08T17:53:18Z",
-  "dataHash": "sha256:e0a8ecb98db34da59d224b4ba5db401a9e8a292e693aaba721d4b0e919116f92",
+  "builtAt": "2026-12-10T22:10:52Z",
+  "dataHash": "sha256:9aa2a9305eaa21b770b5ab61019a2152767d8d41b4646a134f3599fd7cc5d1eb",
   "source": {
     "opendota": "OpenDota API — https://www.opendota.com",
     "liquipedia": "placements/призовые/ростеры — deferred (нет доступа Liquipedia)"
@@ -15,7 +15,7 @@
   ],
   "counts": {
     "events": 91,
-    "heroes": 127,
+    "heroes": 128,
     "packs": 1261,
     "players": 742
   }
