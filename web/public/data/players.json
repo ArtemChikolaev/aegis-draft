@@ -1221,7 +1221,7 @@
       {
         "teamId": 15,
         "teamName": "LGD Gaming",
-        "games": 59
+        "games": 61
       },
       {
         "teamId": 142,
@@ -1407,7 +1407,7 @@
       {
         "teamId": 9823272,
         "teamName": "Team Yandex",
-        "games": 286
+        "games": 288
       }
     ]
   },
@@ -1838,7 +1838,7 @@
       {
         "teamId": 15,
         "teamName": "LGD Gaming",
-        "games": 59
+        "games": 61
       },
       {
         "teamId": 39,
@@ -3574,7 +3574,7 @@
       {
         "teamId": 15,
         "teamName": "LGD Gaming",
-        "games": 59
+        "games": 61
       },
       {
         "teamId": 39,
@@ -7750,7 +7750,7 @@
       {
         "teamId": 36,
         "teamName": "Natus Vincere",
-        "games": 173
+        "games": 176
       },
       {
         "teamId": 9017006,
@@ -8590,7 +8590,7 @@
       {
         "teamId": 10182357,
         "teamName": "1win",
-        "games": 80
+        "games": 82
       }
     ]
   },
@@ -8936,7 +8936,7 @@
       {
         "teamId": 15,
         "teamName": "LGD Gaming",
-        "games": 59
+        "games": 61
       },
       {
         "teamId": 39,
@@ -10612,7 +10612,7 @@
       {
         "teamId": 2163,
         "teamName": "Team Liquid",
-        "games": 1102
+        "games": 1107
       },
       {
         "teamId": 111474,
@@ -11937,7 +11937,7 @@
       {
         "teamId": 2163,
         "teamName": "Team Liquid",
-        "games": 306
+        "games": 311
       },
       {
         "teamId": 8261818,
@@ -12636,7 +12636,7 @@
       {
         "teamId": 9823272,
         "teamName": "Team Yandex",
-        "games": 298
+        "games": 300
       }
     ]
   },
@@ -14005,7 +14005,7 @@
       {
         "teamId": 9823272,
         "teamName": "Team Yandex",
-        "games": 69
+        "games": 71
       }
     ]
   },
@@ -14220,13 +14220,14 @@
     "nickname": "Niku",
     "primaryRole": "mid",
     "rolesPlayed": [
-      "mid"
+      "mid",
+      "offlane"
     ],
     "teams": [
       {
         "teamId": 36,
         "teamName": "Natus Vincere",
-        "games": 173
+        "games": 176
       },
       {
         "teamId": 9017006,
@@ -17961,7 +17962,7 @@
       {
         "teamId": 2163,
         "teamName": "Team Liquid",
-        "games": 44
+        "games": 49
       },
       {
         "teamId": 486667,
@@ -18568,7 +18569,7 @@
       {
         "teamId": 9823272,
         "teamName": "Team Yandex",
-        "games": 329
+        "games": 331
       }
     ]
   },
@@ -19268,7 +19269,7 @@
       {
         "teamId": 10182357,
         "teamName": "1win",
-        "games": 62
+        "games": 64
       }
     ]
   },
@@ -19714,7 +19715,7 @@
       {
         "teamId": 10182357,
         "teamName": "1win",
-        "games": 80
+        "games": 82
       }
     ]
   },
@@ -20208,7 +20209,7 @@
       {
         "teamId": 15,
         "teamName": "LGD Gaming",
-        "games": 59
+        "games": 61
       },
       {
         "teamId": 67,
@@ -23490,7 +23491,7 @@
       {
         "teamId": 2163,
         "teamName": "Team Liquid",
-        "games": 1092
+        "games": 1097
       },
       {
         "teamId": 111474,
@@ -23928,7 +23929,7 @@
       {
         "teamId": 36,
         "teamName": "Natus Vincere",
-        "games": 192
+        "games": 195
       },
       {
         "teamId": 9017006,
@@ -24651,7 +24652,7 @@
       {
         "teamId": 10182357,
         "teamName": "1win",
-        "games": 80
+        "games": 82
       }
     ]
   },
@@ -28203,7 +28204,7 @@
       {
         "teamId": 2163,
         "teamName": "Team Liquid",
-        "games": 36
+        "games": 41
       },
       {
         "teamId": 8261234,
@@ -29437,7 +29438,7 @@
       {
         "teamId": 36,
         "teamName": "Natus Vincere",
-        "games": 87
+        "games": 90
       },
       {
         "teamId": 2586976,
@@ -30139,7 +30140,7 @@
       {
         "teamId": 10182357,
         "teamName": "1win",
-        "games": 80
+        "games": 82
       }
     ]
   },
@@ -30221,7 +30222,7 @@
       {
         "teamId": 9823272,
         "teamName": "Team Yandex",
-        "games": 298
+        "games": 300
       }
     ]
   },
@@ -30942,13 +30943,14 @@
     "primaryRole": "safelane",
     "rolesPlayed": [
       "safelane",
+      "mid",
       "offlane"
     ],
     "teams": [
       {
         "teamId": 36,
         "teamName": "Natus Vincere",
-        "games": 173
+        "games": 176
       },
       {
         "teamId": 9017006,
