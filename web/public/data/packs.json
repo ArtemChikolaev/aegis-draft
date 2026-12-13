@@ -80725,7 +80725,7 @@
         "ovr": 70,
         "impact": 69,
         "economy": 86,
-        "reliability": 71,
+        "reliability": 72,
         "games": 20
       },
       {
@@ -80735,7 +80735,7 @@
         "ovr": 72,
         "impact": 73,
         "economy": 85,
-        "reliability": 75,
+        "reliability": 76,
         "games": 20
       },
       {
@@ -80744,8 +80744,8 @@
         "role": "mid",
         "ovr": 71,
         "impact": 62,
-        "economy": 84,
-        "reliability": 79,
+        "economy": 86,
+        "reliability": 80,
         "games": 20
       },
       {
@@ -80753,7 +80753,7 @@
         "nickname": "Davai",
         "role": "offlane",
         "ovr": 70,
-        "impact": 70,
+        "impact": 71,
         "economy": 76,
         "reliability": 69,
         "games": 20
@@ -80765,7 +80765,7 @@
         "ovr": 71,
         "impact": 75,
         "economy": 67,
-        "reliability": 82,
+        "reliability": 83,
         "games": 20
       }
     ],
@@ -80802,7 +80802,7 @@
         "ovr": 81,
         "impact": 76,
         "economy": 82,
-        "reliability": 83,
+        "reliability": 82,
         "games": 21
       },
       {
@@ -80810,19 +80810,19 @@
         "nickname": "Niku",
         "role": "mid",
         "ovr": 83,
-        "impact": 84,
+        "impact": 85,
         "economy": 88,
-        "reliability": 70,
+        "reliability": 69,
         "games": 21
       },
       {
         "accountId": 835864135,
         "nickname": "pma",
         "role": "offlane",
-        "ovr": 80,
-        "impact": 77,
+        "ovr": 79,
+        "impact": 78,
         "economy": 81,
-        "reliability": 73,
+        "reliability": 71,
         "games": 21
       },
       {
@@ -80840,9 +80840,9 @@
         "nickname": "gotthejuice",
         "role": "safelane",
         "ovr": 80,
-        "impact": 70,
-        "economy": 83,
-        "reliability": 80,
+        "impact": 71,
+        "economy": 85,
+        "reliability": 83,
         "games": 21
       }
     ],
@@ -80880,57 +80880,57 @@
         "impact": 71,
         "economy": 76,
         "reliability": 91,
-        "games": 19
+        "games": 21
       },
       {
         "accountId": 77490514,
         "nickname": "Boxi",
         "role": "support",
         "ovr": 83,
-        "impact": 67,
-        "economy": 74,
+        "impact": 68,
+        "economy": 75,
         "reliability": 87,
-        "games": 19
+        "games": 21
       },
       {
         "accountId": 152962063,
         "nickname": "m1CKe",
         "role": "safelane",
-        "ovr": 85,
+        "ovr": 84,
         "impact": 83,
-        "economy": 75,
-        "reliability": 83,
-        "games": 19
+        "economy": 72,
+        "reliability": 81,
+        "games": 21
       },
       {
         "accountId": 292921272,
         "nickname": "Wisper",
         "role": "offlane",
-        "ovr": 87,
-        "impact": 74,
+        "ovr": 86,
+        "impact": 72,
         "economy": 87,
         "reliability": 90,
-        "games": 19
+        "games": 21
       },
       {
         "accountId": 898455820,
         "nickname": "Malr1ne",
         "role": "mid",
-        "ovr": 89,
+        "ovr": 90,
         "impact": 81,
-        "economy": 91,
-        "reliability": 90,
-        "games": 19
+        "economy": 93,
+        "reliability": 92,
+        "games": 21
       }
     ],
     "signatureHeroes": [
       7,
       30,
-      38,
       55,
       65,
       79,
       97,
+      112,
       126,
       137,
       145
@@ -80954,7 +80954,7 @@
         "nickname": "Corrupted",
         "role": "offlane",
         "ovr": 80,
-        "impact": 87,
+        "impact": 88,
         "economy": 85,
         "reliability": 77,
         "games": 15
@@ -80963,10 +80963,10 @@
         "accountId": 333351042,
         "nickname": "mrls",
         "role": "support",
-        "ovr": 81,
+        "ovr": 80,
         "impact": 85,
         "economy": 86,
-        "reliability": 82,
+        "reliability": 81,
         "games": 15
       },
       {
@@ -80975,7 +80975,7 @@
         "role": "safelane",
         "ovr": 77,
         "impact": 79,
-        "economy": 77,
+        "economy": 78,
         "reliability": 74,
         "games": 15
       },
@@ -80984,9 +80984,9 @@
         "nickname": "Rain",
         "role": "mid",
         "ovr": 79,
-        "impact": 78,
+        "impact": 79,
         "economy": 88,
-        "reliability": 70,
+        "reliability": 71,
         "games": 15
       },
       {
@@ -80996,7 +80996,7 @@
         "ovr": 74,
         "impact": 68,
         "economy": 72,
-        "reliability": 75,
+        "reliability": 76,
         "games": 15
       }
     ],
@@ -81041,7 +81041,7 @@
         "nickname": "skem",
         "role": "support",
         "ovr": 79,
-        "impact": 79,
+        "impact": 78,
         "economy": 87,
         "reliability": 81,
         "games": 15
@@ -81070,10 +81070,10 @@
         "accountId": 402583877,
         "nickname": "SSS",
         "role": "offlane",
-        "ovr": 81,
+        "ovr": 82,
         "impact": 83,
         "economy": 88,
-        "reliability": 87,
+        "reliability": 88,
         "games": 15
       }
     ],
@@ -81148,7 +81148,7 @@
         "nickname": "TK",
         "role": "support",
         "ovr": 66,
-        "impact": 74,
+        "impact": 73,
         "economy": 67,
         "reliability": 74,
         "games": 17
@@ -81184,51 +81184,51 @@
         "accountId": 106305042,
         "nickname": "Larl",
         "role": "mid",
-        "ovr": 86,
-        "impact": 88,
-        "economy": 88,
-        "reliability": 84,
-        "games": 17
+        "ovr": 83,
+        "impact": 87,
+        "economy": 87,
+        "reliability": 85,
+        "games": 20
       },
       {
         "accountId": 140835095,
         "nickname": "Batyuk",
         "role": "offlane",
-        "ovr": 86,
-        "impact": 85,
+        "ovr": 84,
+        "impact": 86,
         "economy": 91,
-        "reliability": 87,
-        "games": 17
+        "reliability": 89,
+        "games": 20
       },
       {
         "accountId": 218231587,
         "nickname": "not_me",
         "role": "support",
-        "ovr": 84,
-        "impact": 88,
-        "economy": 85,
-        "reliability": 80,
-        "games": 17
+        "ovr": 80,
+        "impact": 86,
+        "economy": 84,
+        "reliability": 73,
+        "games": 20
       },
       {
         "accountId": 321580662,
         "nickname": "Yatoro",
         "role": "safelane",
-        "ovr": 84,
-        "impact": 84,
-        "economy": 83,
-        "reliability": 80,
-        "games": 17
+        "ovr": 80,
+        "impact": 82,
+        "economy": 79,
+        "reliability": 76,
+        "games": 20
       },
       {
         "accountId": 847565596,
         "nickname": "rue",
         "role": "support",
-        "ovr": 82,
-        "impact": 80,
-        "economy": 77,
-        "reliability": 78,
-        "games": 17
+        "ovr": 78,
+        "impact": 77,
+        "economy": 73,
+        "reliability": 76,
+        "games": 20
       }
     ],
     "signatureHeroes": [
@@ -81237,8 +81237,8 @@
       23,
       30,
       65,
-      93,
       105,
+      120,
       121,
       131,
       145
@@ -81294,7 +81294,7 @@
         "ovr": 72,
         "impact": 74,
         "economy": 68,
-        "reliability": 66,
+        "reliability": 67,
         "games": 17
       },
       {
@@ -81348,10 +81348,10 @@
         "accountId": 126842529,
         "nickname": "Ws`",
         "role": "offlane",
-        "ovr": 71,
+        "ovr": 70,
         "impact": 77,
         "economy": 79,
-        "reliability": 81,
+        "reliability": 80,
         "games": 14
       },
       {
@@ -81428,7 +81428,7 @@
         "ovr": 68,
         "impact": 70,
         "economy": 80,
-        "reliability": 71,
+        "reliability": 72,
         "games": 16
       },
       {
@@ -81436,7 +81436,7 @@
         "nickname": "Yang",
         "role": "offlane",
         "ovr": 69,
-        "impact": 74,
+        "impact": 73,
         "economy": 67,
         "reliability": 78,
         "games": 16
@@ -81445,10 +81445,10 @@
         "accountId": 173978074,
         "nickname": "NothingToSay",
         "role": "mid",
-        "ovr": 69,
+        "ovr": 68,
         "impact": 69,
-        "economy": 75,
-        "reliability": 84,
+        "economy": 74,
+        "reliability": 83,
         "games": 16
       },
       {
@@ -81457,7 +81457,7 @@
         "role": "safelane",
         "ovr": 71,
         "impact": 80,
-        "economy": 73,
+        "economy": 74,
         "reliability": 84,
         "games": 16
       }
@@ -81505,7 +81505,7 @@
         "ovr": 67,
         "impact": 65,
         "economy": 66,
-        "reliability": 70,
+        "reliability": 71,
         "games": 14
       },
       {
@@ -81523,9 +81523,9 @@
         "nickname": "NARMAN",
         "role": "support",
         "ovr": 72,
-        "impact": 80,
+        "impact": 81,
         "economy": 69,
-        "reliability": 74,
+        "reliability": 75,
         "games": 14
       },
       {
@@ -81534,8 +81534,8 @@
         "role": "safelane",
         "ovr": 69,
         "impact": 76,
-        "economy": 67,
-        "reliability": 72,
+        "economy": 68,
+        "reliability": 73,
         "games": 14
       }
     ],
@@ -81570,10 +81570,10 @@
         "nickname": "Maladych",
         "role": "support",
         "ovr": 86,
-        "impact": 78,
-        "economy": 89,
-        "reliability": 77,
-        "games": 16
+        "impact": 79,
+        "economy": 90,
+        "reliability": 74,
+        "games": 18
       },
       {
         "accountId": 103735745,
@@ -81581,39 +81581,39 @@
         "role": "support",
         "ovr": 89,
         "impact": 76,
-        "economy": 91,
+        "economy": 92,
         "reliability": 86,
-        "games": 16
+        "games": 18
       },
       {
         "accountId": 171262902,
         "nickname": "医者watson`",
         "role": "safelane",
         "ovr": 93,
-        "impact": 86,
+        "impact": 87,
         "economy": 89,
         "reliability": 92,
-        "games": 16
+        "games": 18
       },
       {
         "accountId": 183719386,
         "nickname": "AMMAR_THE_F",
         "role": "offlane",
-        "ovr": 91,
-        "impact": 86,
+        "ovr": 92,
+        "impact": 87,
         "economy": 92,
-        "reliability": 83,
-        "games": 16
+        "reliability": 84,
+        "games": 18
       },
       {
         "accountId": 312436974,
         "nickname": "CHIRA_JUNIOR",
         "role": "mid",
-        "ovr": 86,
+        "ovr": 87,
         "impact": 71,
-        "economy": 82,
+        "economy": 83,
         "reliability": 91,
-        "games": 16
+        "games": 18
       }
     ],
     "signatureHeroes": [
@@ -81622,11 +81622,11 @@
       30,
       48,
       65,
-      66,
       79,
       105,
       114,
-      129
+      129,
+      145
     ]
   },
   {
@@ -81658,8 +81658,8 @@
         "role": "mid",
         "ovr": 81,
         "impact": 78,
-        "economy": 80,
-        "reliability": 84,
+        "economy": 79,
+        "reliability": 85,
         "games": 14
       },
       {
@@ -81687,8 +81687,8 @@
         "nickname": "Satanic",
         "role": "safelane",
         "ovr": 80,
-        "impact": 79,
-        "economy": 82,
+        "impact": 80,
+        "economy": 81,
         "reliability": 72,
         "games": 14
       }
@@ -81725,8 +81725,8 @@
         "role": "support",
         "ovr": 75,
         "impact": 73,
-        "economy": 68,
-        "reliability": 77,
+        "economy": 67,
+        "reliability": 76,
         "games": 15
       },
       {
@@ -81734,7 +81734,7 @@
         "nickname": "RCY",
         "role": "mid",
         "ovr": 77,
-        "impact": 77,
+        "impact": 78,
         "economy": 75,
         "reliability": 81,
         "games": 15
@@ -81763,10 +81763,10 @@
         "accountId": 191362875,
         "nickname": "Speeed",
         "role": "support",
-        "ovr": 80,
-        "impact": 88,
-        "economy": 71,
-        "reliability": 82,
+        "ovr": 79,
+        "impact": 87,
+        "economy": 70,
+        "reliability": 81,
         "games": 15
       }
     ],
@@ -81833,14 +81833,14 @@
         "ovr": 68,
         "impact": 69,
         "economy": 66,
-        "reliability": 67,
+        "reliability": 68,
         "games": 13
       },
       {
         "accountId": 1171243748,
         "nickname": "ɹǝʞɹɐd⚔️",
         "role": "safelane",
-        "ovr": 73,
+        "ovr": 74,
         "impact": 75,
         "economy": 82,
         "reliability": 67,
@@ -81920,7 +81920,7 @@
         "ovr": 68,
         "impact": 74,
         "economy": 70,
-        "reliability": 82,
+        "reliability": 81,
         "games": 12
       }
     ],
@@ -81954,63 +81954,63 @@
         "accountId": 86698277,
         "nickname": "33",
         "role": "offlane",
-        "ovr": 77,
-        "impact": 76,
-        "economy": 79,
-        "reliability": 72,
-        "games": 20
+        "ovr": 81,
+        "impact": 77,
+        "economy": 80,
+        "reliability": 77,
+        "games": 25
       },
       {
         "accountId": 93618577,
         "nickname": "bzm",
         "role": "mid",
-        "ovr": 76,
+        "ovr": 79,
         "impact": 73,
-        "economy": 72,
-        "reliability": 67,
-        "games": 20
+        "economy": 75,
+        "reliability": 69,
+        "games": 25
       },
       {
         "accountId": 136829091,
         "nickname": "Whitemon",
         "role": "support",
-        "ovr": 81,
-        "impact": 85,
-        "economy": 87,
-        "reliability": 79,
-        "games": 20
+        "ovr": 85,
+        "impact": 87,
+        "economy": 88,
+        "reliability": 81,
+        "games": 25
       },
       {
         "accountId": 331855530,
         "nickname": "Pure",
         "role": "safelane",
-        "ovr": 80,
-        "impact": 73,
-        "economy": 88,
-        "reliability": 78,
-        "games": 20
+        "ovr": 84,
+        "impact": 75,
+        "economy": 91,
+        "reliability": 80,
+        "games": 25
       },
       {
         "accountId": 346412363,
         "nickname": "Ari",
         "role": "support",
-        "ovr": 81,
-        "impact": 87,
-        "economy": 75,
-        "reliability": 77,
-        "games": 20
+        "ovr": 86,
+        "impact": 88,
+        "economy": 79,
+        "reliability": 82,
+        "games": 25
       }
     ],
     "signatureHeroes": [
       16,
       19,
+      21,
       23,
+      37,
       38,
       68,
       69,
       79,
-      80,
-      88,
       155
     ]
   },
@@ -82061,8 +82061,8 @@
         "accountId": 217472313,
         "nickname": "Xakoda",
         "role": "support",
-        "ovr": 68,
-        "impact": 70,
+        "ovr": 69,
+        "impact": 71,
         "economy": 64,
         "reliability": 63,
         "games": 13
@@ -82109,50 +82109,50 @@
         "nickname": "MieRo",
         "role": "offlane",
         "ovr": 85,
-        "impact": 85,
-        "economy": 75,
-        "reliability": 86,
-        "games": 19
+        "impact": 86,
+        "economy": 74,
+        "reliability": 84,
+        "games": 21
       },
       {
         "accountId": 172099728,
         "nickname": "Kiritych~",
         "role": "safelane",
-        "ovr": 84,
-        "impact": 73,
-        "economy": 86,
+        "ovr": 83,
+        "impact": 72,
+        "economy": 85,
         "reliability": 87,
-        "games": 19
+        "games": 21
       },
       {
         "accountId": 196878136,
         "nickname": "Kataomi`",
         "role": "support",
         "ovr": 79,
-        "impact": 65,
-        "economy": 76,
+        "impact": 64,
+        "economy": 75,
         "reliability": 79,
-        "games": 19
+        "games": 21
       },
       {
         "accountId": 317880638,
         "nickname": "Save-",
         "role": "support",
-        "ovr": 87,
-        "impact": 87,
-        "economy": 87,
+        "ovr": 88,
+        "impact": 89,
+        "economy": 89,
         "reliability": 89,
-        "games": 19
+        "games": 21
       },
       {
         "accountId": 858106446,
         "nickname": "kiyotaka",
         "role": "mid",
         "ovr": 83,
-        "impact": 77,
-        "economy": 85,
-        "reliability": 80,
-        "games": 19
+        "impact": 76,
+        "economy": 84,
+        "reliability": 75,
+        "games": 21
       }
     ],
     "signatureHeroes": [
