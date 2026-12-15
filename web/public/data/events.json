@@ -213,7 +213,7 @@
     "name": "SAPPHIRE OGA DOTA PIT EU/CIS",
     "type": "tier1",
     "year": 2021,
-    "startDate": "2021-12-13",
+    "startDate": "2021-12-16",
     "endDate": "2021-12-20",
     "formats": [
       "last_5y"
@@ -1031,7 +1031,7 @@
     "type": "tier1",
     "year": 2026,
     "startDate": "2026-12-02",
-    "endDate": "2026-12-12",
+    "endDate": "2026-12-13",
     "formats": [
       "last_1y",
       "last_2y",
