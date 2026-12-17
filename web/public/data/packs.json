@@ -10200,81 +10200,6 @@
     ]
   },
   {
-    "id": "league-13804-36",
-    "eventId": "league-13804",
-    "teamId": 36,
-    "teamName": "Natus Vincere",
-    "tag": "NAVI",
-    "logoUrl": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
-    "formats": [
-      "last_5y"
-    ],
-    "players": [
-      {
-        "accountId": 89550641,
-        "nickname": "positiv vibes",
-        "role": "offlane",
-        "ovr": 72,
-        "impact": 76,
-        "economy": 71,
-        "reliability": 74,
-        "games": 3
-      },
-      {
-        "accountId": 106573901,
-        "nickname": "No[o]ne-",
-        "role": "mid",
-        "ovr": 72,
-        "impact": 74,
-        "economy": 73,
-        "reliability": 76,
-        "games": 3
-      },
-      {
-        "accountId": 123051238,
-        "nickname": "ALOHADANCE",
-        "role": "support",
-        "ovr": 73,
-        "impact": 76,
-        "economy": 76,
-        "reliability": 72,
-        "games": 3
-      },
-      {
-        "accountId": 134556694,
-        "nickname": "Solo",
-        "role": "support",
-        "ovr": 73,
-        "impact": 77,
-        "economy": 74,
-        "reliability": 76,
-        "games": 3
-      },
-      {
-        "accountId": 152455523,
-        "nickname": "V-Tune",
-        "role": "safelane",
-        "ovr": 74,
-        "impact": 79,
-        "economy": 77,
-        "reliability": 74,
-        "games": 3
-      }
-    ],
-    "signatureHeroes": [
-      1,
-      13,
-      16,
-      23,
-      26,
-      39,
-      48,
-      63,
-      75,
-      86
-    ]
-  },
-  {
     "id": "league-13804-2163",
     "eventId": "league-13804",
     "teamId": 2163,
@@ -10289,51 +10214,51 @@
         "accountId": 54580962,
         "nickname": "Insania ",
         "role": "support",
-        "ovr": 79,
-        "impact": 71,
+        "ovr": 72,
+        "impact": 74,
         "economy": 73,
-        "reliability": 78,
-        "games": 5
+        "reliability": 74,
+        "games": 3
       },
       {
         "accountId": 72312627,
         "nickname": "kimchi",
         "role": "safelane",
-        "ovr": 81,
-        "impact": 74,
-        "economy": 81,
-        "reliability": 77,
-        "games": 5
+        "ovr": 72,
+        "impact": 75,
+        "economy": 73,
+        "reliability": 75,
+        "games": 3
       },
       {
         "accountId": 73562326,
         "nickname": "Chao P",
         "role": "offlane",
-        "ovr": 80,
-        "impact": 77,
-        "economy": 77,
-        "reliability": 76,
-        "games": 5
+        "ovr": 71,
+        "impact": 73,
+        "economy": 73,
+        "reliability": 72,
+        "games": 3
       },
       {
         "accountId": 77490514,
         "nickname": "Boxi",
         "role": "support",
-        "ovr": 78,
-        "impact": 70,
-        "economy": 81,
-        "reliability": 70,
-        "games": 5
+        "ovr": 72,
+        "impact": 73,
+        "economy": 79,
+        "reliability": 72,
+        "games": 3
       },
       {
         "accountId": 152962063,
         "nickname": "m1CKe",
         "role": "mid",
-        "ovr": 81,
-        "impact": 78,
-        "economy": 81,
-        "reliability": 79,
-        "games": 5
+        "ovr": 73,
+        "impact": 74,
+        "economy": 77,
+        "reliability": 78,
+        "games": 3
       }
     ],
     "signatureHeroes": [
@@ -10341,87 +10266,12 @@
       9,
       25,
       39,
-      42,
       48,
-      60,
       71,
       76,
-      114
-    ]
-  },
-  {
-    "id": "league-13804-111474",
-    "eventId": "league-13804",
-    "teamId": 111474,
-    "teamName": "Alliance",
-    "tag": "Alliance",
-    "logoUrl": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/111474.png",
-    "formats": [
-      "last_5y"
-    ],
-    "players": [
-      {
-        "accountId": 18180970,
-        "nickname": "Handsken",
-        "role": "support",
-        "ovr": 69,
-        "impact": 76,
-        "economy": 77,
-        "reliability": 76,
-        "games": 2
-      },
-      {
-        "accountId": 58513047,
-        "nickname": "Supream^",
-        "role": "mid",
-        "ovr": 68,
-        "impact": 75,
-        "economy": 73,
-        "reliability": 75,
-        "games": 2
-      },
-      {
-        "accountId": 87063175,
-        "nickname": "Lelis",
-        "role": "offlane",
-        "ovr": 69,
-        "impact": 77,
-        "economy": 78,
-        "reliability": 77,
-        "games": 2
-      },
-      {
-        "accountId": 92601861,
-        "nickname": "Yabujin",
-        "role": "support",
-        "ovr": 68,
-        "impact": 74,
-        "economy": 76,
-        "reliability": 74,
-        "games": 2
-      },
-      {
-        "accountId": 412753955,
-        "nickname": "niko",
-        "role": "safelane",
-        "ovr": 69,
-        "impact": 73,
-        "economy": 78,
-        "reliability": 77,
-        "games": 2
-      }
-    ],
-    "signatureHeroes": [
-      40,
-      42,
-      71,
-      74,
-      79,
-      95,
-      110,
-      126,
-      128,
-      129
+      85,
+      91,
+      109
     ]
   },
   {
@@ -10439,63 +10289,63 @@
         "accountId": 84772440,
         "nickname": "keyboard cat",
         "role": "offlane",
-        "ovr": 72,
-        "impact": 66,
+        "ovr": 63,
+        "impact": 67,
         "economy": 70,
-        "reliability": 71,
-        "games": 7
+        "reliability": 66,
+        "games": 5
       },
       {
         "accountId": 87278757,
         "nickname": "Puppey",
         "role": "support",
-        "ovr": 76,
+        "ovr": 66,
         "impact": 76,
-        "economy": 80,
-        "reliability": 78,
-        "games": 7
+        "economy": 75,
+        "reliability": 72,
+        "games": 5
       },
       {
         "accountId": 89117038,
         "nickname": "jack",
         "role": "support",
-        "ovr": 77,
-        "impact": 84,
-        "economy": 74,
-        "reliability": 76,
-        "games": 7
+        "ovr": 67,
+        "impact": 76,
+        "economy": 73,
+        "reliability": 78,
+        "games": 5
       },
       {
         "accountId": 111620041,
         "nickname": "SumaiL-",
         "role": "mid",
-        "ovr": 72,
-        "impact": 73,
-        "economy": 68,
+        "ovr": 63,
+        "impact": 68,
+        "economy": 65,
         "reliability": 68,
-        "games": 7
+        "games": 5
       },
       {
         "accountId": 121769650,
         "nickname": "SPOCIUCH",
         "role": "safelane",
-        "ovr": 77,
-        "impact": 79,
-        "economy": 83,
-        "reliability": 68,
-        "games": 7
+        "ovr": 67,
+        "impact": 75,
+        "economy": 81,
+        "reliability": 67,
+        "games": 5
       }
     ],
     "signatureHeroes": [
       3,
       10,
-      12,
       15,
       16,
       21,
       33,
       39,
-      76,
+      46,
+      51,
       88
     ]
   },
@@ -10514,60 +10364,60 @@
         "accountId": 90125566,
         "nickname": "Misha",
         "role": "support",
-        "ovr": 70,
-        "impact": 72,
-        "economy": 67,
-        "reliability": 77,
-        "games": 8
+        "ovr": 76,
+        "impact": 75,
+        "economy": 76,
+        "reliability": 78,
+        "games": 5
       },
       {
         "accountId": 93618577,
         "nickname": "bzm",
         "role": "mid",
-        "ovr": 72,
-        "impact": 80,
-        "economy": 77,
-        "reliability": 66,
-        "games": 8
+        "ovr": 76,
+        "impact": 82,
+        "economy": 74,
+        "reliability": 73,
+        "games": 5
       },
       {
         "accountId": 167976729,
         "nickname": "Yuragi",
         "role": "safelane",
-        "ovr": 71,
+        "ovr": 78,
         "impact": 83,
-        "economy": 69,
-        "reliability": 71,
-        "games": 8
+        "economy": 80,
+        "reliability": 76,
+        "games": 5
       },
       {
         "accountId": 183719386,
         "nickname": "AMMAR_THE_F",
         "role": "offlane",
-        "ovr": 70,
-        "impact": 76,
-        "economy": 72,
-        "reliability": 71,
-        "games": 8
+        "ovr": 77,
+        "impact": 82,
+        "economy": 77,
+        "reliability": 78,
+        "games": 5
       },
       {
         "accountId": 401792574,
         "nickname": "Taiga",
         "role": "support",
-        "ovr": 70,
-        "impact": 77,
-        "economy": 72,
-        "reliability": 70,
-        "games": 8
+        "ovr": 77,
+        "impact": 80,
+        "economy": 76,
+        "reliability": 76,
+        "games": 5
       }
     ],
     "signatureHeroes": [
+      10,
       15,
       26,
       34,
-      46,
-      60,
-      63,
+      48,
+      56,
       65,
       88,
       106,
@@ -10589,63 +10439,63 @@
         "accountId": 113331514,
         "nickname": "Miposhka",
         "role": "support",
-        "ovr": 74,
-        "impact": 66,
-        "economy": 65,
-        "reliability": 76,
-        "games": 10
+        "ovr": 75,
+        "impact": 65,
+        "economy": 67,
+        "reliability": 71,
+        "games": 7
       },
       {
         "accountId": 256156323,
         "nickname": "Mira",
         "role": "support",
-        "ovr": 77,
+        "ovr": 79,
         "impact": 75,
-        "economy": 75,
-        "reliability": 75,
-        "games": 10
+        "economy": 77,
+        "reliability": 77,
+        "games": 7
       },
       {
         "accountId": 302214028,
         "nickname": "Collapse",
         "role": "offlane",
-        "ovr": 78,
-        "impact": 77,
+        "ovr": 79,
+        "impact": 72,
         "economy": 82,
         "reliability": 77,
-        "games": 10
+        "games": 7
       },
       {
         "accountId": 321580662,
         "nickname": "Yatoro",
         "role": "safelane",
-        "ovr": 75,
-        "impact": 69,
-        "economy": 70,
-        "reliability": 78,
-        "games": 10
+        "ovr": 77,
+        "impact": 70,
+        "economy": 74,
+        "reliability": 76,
+        "games": 7
       },
       {
         "accountId": 431770905,
         "nickname": "TORONTOTOKYO",
         "role": "mid",
-        "ovr": 77,
-        "impact": 69,
-        "economy": 84,
-        "reliability": 78,
-        "games": 10
+        "ovr": 79,
+        "impact": 73,
+        "economy": 81,
+        "reliability": 77,
+        "games": 7
       }
     ],
     "signatureHeroes": [
       3,
       10,
-      11,
+      13,
       15,
+      16,
+      18,
       29,
-      76,
       83,
       106,
-      114,
       121
     ]
   },
@@ -10664,63 +10514,63 @@
         "accountId": 34505203,
         "nickname": "mc",
         "role": "offlane",
-        "ovr": 64,
-        "impact": 76,
-        "economy": 67,
-        "reliability": 68,
-        "games": 4
+        "ovr": 69,
+        "impact": 77,
+        "economy": 70,
+        "reliability": 75,
+        "games": 2
       },
       {
         "accountId": 82262664,
         "nickname": "kky",
         "role": "support",
-        "ovr": 64,
+        "ovr": 68,
         "impact": 72,
-        "economy": 69,
-        "reliability": 71,
-        "games": 4
+        "economy": 71,
+        "reliability": 74,
+        "games": 2
       },
       {
         "accountId": 101356886,
         "nickname": "GH",
         "role": "support",
-        "ovr": 64,
-        "impact": 75,
-        "economy": 67,
-        "reliability": 69,
-        "games": 4
+        "ovr": 69,
+        "impact": 76,
+        "economy": 72,
+        "reliability": 72,
+        "games": 2
       },
       {
         "accountId": 105248644,
         "nickname": "Miracle-",
         "role": "mid",
-        "ovr": 63,
-        "impact": 69,
-        "economy": 67,
+        "ovr": 68,
+        "impact": 73,
+        "economy": 72,
         "reliability": 72,
-        "games": 4
+        "games": 2
       },
       {
         "accountId": 113995822,
         "nickname": "Hamster Combacster",
         "role": "safelane",
-        "ovr": 62,
-        "impact": 68,
-        "economy": 67,
-        "reliability": 71,
-        "games": 4
+        "ovr": 68,
+        "impact": 72,
+        "economy": 70,
+        "reliability": 73,
+        "games": 2
       }
     ],
     "signatureHeroes": [
-      6,
       10,
       16,
       23,
-      25,
       48,
-      53,
+      64,
+      76,
       86,
       100,
+      102,
       128
     ]
   },
@@ -10739,62 +10589,62 @@
         "accountId": 10366616,
         "nickname": "Sneyking",
         "role": "support",
-        "ovr": 89,
-        "impact": 90,
-        "economy": 90,
-        "reliability": 83,
-        "games": 13
+        "ovr": 87,
+        "impact": 89,
+        "economy": 89,
+        "reliability": 82,
+        "games": 10
       },
       {
         "accountId": 86698277,
         "nickname": "33",
         "role": "offlane",
         "ovr": 85,
-        "impact": 72,
-        "economy": 90,
+        "impact": 78,
+        "economy": 89,
         "reliability": 89,
-        "games": 13
+        "games": 10
       },
       {
         "accountId": 86799300,
         "nickname": "ʕง•ᴥ•ʔง ʕง•ᴥ•ʔง ʕง•ᴥ•ʔง",
         "role": "support",
         "ovr": 84,
-        "impact": 70,
-        "economy": 88,
-        "reliability": 88,
-        "games": 13
+        "impact": 72,
+        "economy": 86,
+        "reliability": 87,
+        "games": 10
       },
       {
         "accountId": 94786276,
         "nickname": "drown",
         "role": "mid",
-        "ovr": 88,
-        "impact": 86,
-        "economy": 89,
-        "reliability": 89,
-        "games": 13
+        "ovr": 86,
+        "impact": 85,
+        "economy": 87,
+        "reliability": 85,
+        "games": 10
       },
       {
         "accountId": 100058342,
         "nickname": "skiter",
         "role": "safelane",
-        "ovr": 82,
-        "impact": 77,
-        "economy": 69,
-        "reliability": 86,
-        "games": 13
+        "ovr": 83,
+        "impact": 78,
+        "economy": 78,
+        "reliability": 89,
+        "games": 10
       }
     ],
     "signatureHeroes": [
       3,
-      4,
       15,
       39,
       42,
-      55,
+      61,
       63,
       69,
+      71,
       88,
       91
     ]
