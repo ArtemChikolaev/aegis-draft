@@ -127,12 +127,15 @@ export function HeroesScreen() {
                 <span className="heroes__rank">{index + 1}</span>
                 <HeroThumb picture={row.picture} name={row.name} />
                 {withTags && (
-                  <TagChips
-                    chips={heroChips(row.id, t)}
-                    testId={`hero-tags-${row.id}`}
-                    onSelect={setTag}
-                    selectLabel={() => t("heroTag.showAll")}
-                  />
+                  <span>
+                    <TagChips
+                      chips={heroChips(row.id, t)}
+                      testId={`hero-tags-${row.id}`}
+                      onSelect={setTag}
+                      selectLabel={() => t("heroTag.showAll")}
+                    />
+                    {heroTags(row.id)?.auto && <small className="muted">{t("heroTag.pending")}</small>}
+                  </span>
                 )}
                 <span className="heroes__bar" aria-hidden="true">
                   <span style={{ width: `${peak > 0 ? (barValue(row, sort) / peak) * 100 : 0}%` }} />
@@ -162,7 +165,7 @@ function heroChips(
   const tags = heroTags(heroId);
   if (!tags) return [];
   return [
-    { key: tags.attr, label: t(`heroAttr.${tags.attr}` as MessageKey), tone: "attribute" },
+    ...(tags.attr ? [{ key: tags.attr, label: t(`heroAttr.${tags.attr}` as MessageKey), tone: "attribute" as const }] : []),
     ...tags.lore.map((tag) => ({
       key: tag,
       label: t(`heroTag.${tag}` as MessageKey),

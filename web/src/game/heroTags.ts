@@ -1,7 +1,7 @@
-// Теги героев (R8.1) — курируемый вручную словарь свойств, на который будут опираться условия
-// предметов/пассивок (R8.3) и hero-tag синергии.
+// Теги героев (R8.1) — словарь свойств для предметов, тактик и синергий.
+// Первый снимок нового ID добавляет scripts/sync_hero_tags.ts. Дальше только ручная правка.
 //
-// ПОЧЕМУ ВРУЧНУЮ, А НЕ ИЗ ДАННЫХ. Соблазн вывести теги из патча или из матчей велик, но он ломает
+// Соблазн пересчитывать теги из патча или из матчей велик, но он ломает
 // главное свойство забега: воспроизводимость. Обновление датасета меняло бы смысл уже выданных
 // карточек, и старый seed перестал бы описывать ту же игру — понятная сборка «пять dark-героев»
 // внезапно рассыпалась бы. Поэтому теги — ЗАМОРОЖЕННЫЙ снимок, живущий рядом с кодом и
@@ -41,7 +41,7 @@ export type HeroRange = (typeof HERO_RANGES)[number];
  * - `mortal` — смертный (человек, эльф и т.п.) без сверхъестественной природы и фракции.
  *   Закрывает пробел R12.7: 19 героев вроде Lina/Riki/Sven не имели ни одного lore-тега и были
  *   невидимы для lore-оси целиком. Натягивать на них demon/beast значило бы врать таксономией —
- *   вместо этого ось стала тотальной: у КАЖДОГО героя ≥1 lore-тег (инвариант валидатора).
+ *   у каждого героя после ручной разметки есть хотя бы один lore-тег.
  */
 export const LORE_TAGS = [
   "dark", "light", "demon", "undead", "spirit", "dragon",
@@ -75,40 +75,23 @@ export type GameplayTag = (typeof GAMEPLAY_TAGS)[number];
 
 export type HeroTag = LoreTag | GameplayTag;
 
-export interface HeroTags {
-  attr: HeroAttr;
-  range: HeroRange;
+export type HeroTags = {
   lore: readonly LoreTag[];
   play: readonly GameplayTag[];
   /** Помечен для ревью человеком: классификация спорна либо герой новый и слабо знаком.
    *  Существование флага — требование R8.1: спорные назначения не должны выглядеть как факт. */
   review?: boolean;
-}
-
-interface RawFile {
-  version: number;
-  heroes: Record<string, {
-    attr: string;
-    range: string;
-    lore: string[];
-    play: string[];
-    review?: boolean;
-  }>;
-}
-
-const file = raw as RawFile;
+} & (
+  | { auto?: false; attr: HeroAttr; range: HeroRange }
+  // OpenDota не сообщает лор. Неизвестные свойства не участвуют в бонусах.
+  | { auto: true; review: true; attr: HeroAttr | null; range: HeroRange | null }
+);
 
 /** Версия файла тегов. Входит в игровой контракт через `BALANCE_CONFIG_VERSION`. */
-export const HERO_TAGS_VERSION = file.version;
+export const HERO_TAGS_VERSION = raw.version;
 
 const TAGS_BY_HERO: Map<number, HeroTags> = new Map(
-  Object.entries(file.heroes).map(([id, entry]) => [Number(id), {
-    attr: entry.attr as HeroAttr,
-    range: entry.range as HeroRange,
-    lore: entry.lore as LoreTag[],
-    play: entry.play as GameplayTag[],
-    review: entry.review,
-  }]),
+  Object.entries(raw.heroes).map(([id, entry]) => [Number(id), entry as HeroTags]),
 );
 
 /** Теги героя; `null` — героя нет в курируемом файле (например добавлен новым патчем). */
@@ -153,23 +136,28 @@ export interface TagValidationIssue {
   problem: string;
 }
 
-/** Проверка курируемого файла. Зовётся тестом (он же и есть валидатор из DoD R8.1):
- *  словарь закрыт, объективный слой заполнен, у каждого героя есть хотя бы один gameplay-тег —
- *  иначе условия предметов молча обходили бы часть ростера. */
-export function validateHeroTags(knownHeroIds: readonly number[]): TagValidationIssue[] {
+/** Словари закрыты и для импорта. Пропуски допустимы только до ручной разметки. */
+export function validateHeroTags(
+  knownHeroIds: readonly number[],
+  entries: ReadonlyMap<number, HeroTags> = TAGS_BY_HERO,
+): TagValidationIssue[] {
   const issues: TagValidationIssue[] = [];
   const known = new Set(knownHeroIds);
 
   for (const heroId of knownHeroIds) {
-    const tags = TAGS_BY_HERO.get(heroId);
+    const tags = entries.get(heroId);
     if (!tags) {
       issues.push({ heroId, problem: "нет записи в heroTags.v1.json" });
       continue;
     }
-    if (!(HERO_ATTRS as readonly string[]).includes(tags.attr)) {
+    const pending = tags.auto === true && tags.review === true;
+    if (tags.auto === true && !pending) {
+      issues.push({ heroId, problem: "для авторазметки обязателен review" });
+    }
+    if (!(pending && tags.attr === null) && !HERO_ATTRS.some(attr => attr === tags.attr)) {
       issues.push({ heroId, problem: `неизвестный атрибут "${tags.attr}"` });
     }
-    if (!(HERO_RANGES as readonly string[]).includes(tags.range)) {
+    if (!(pending && tags.range === null) && !HERO_RANGES.some(range => range === tags.range)) {
       issues.push({ heroId, problem: `неизвестная дальность "${tags.range}"` });
     }
     for (const tag of tags.lore) {
@@ -188,17 +176,17 @@ export function validateHeroTags(knownHeroIds: readonly number[]): TagValidation
     if (new Set(tags.play).size !== tags.play.length) {
       issues.push({ heroId, problem: "дубликат в gameplay-тегах" });
     }
-    if (tags.play.length === 0) {
+    if (!pending && tags.play.length === 0) {
       issues.push({ heroId, problem: "ни одного gameplay-тега" });
     }
-    // R12.7: lore-ось тотальна — смертные без фракции несут `mortal`, пустой lore означает
-    // героя, невидимого для всей оси (до инварианта так прошли 19 героев).
-    if (tags.lore.length === 0) {
+    if (pending && tags.lore.length > 0) {
+      issues.push({ heroId, problem: "после ручной разметки лора сними auto" });
+    } else if (!pending && tags.lore.length === 0) {
       issues.push({ heroId, problem: "ни одного lore-тега (смертному положен mortal)" });
     }
   }
 
-  for (const heroId of TAGS_BY_HERO.keys()) {
+  for (const heroId of entries.keys()) {
     if (!known.has(heroId)) {
       issues.push({ heroId, problem: "герой есть в тегах, но отсутствует в heroes.json" });
     }

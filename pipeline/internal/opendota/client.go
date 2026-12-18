@@ -3,6 +3,7 @@ package opendota
 
 import (
 	"context"
+	"encoding/json"
 	"fmt"
 	"net/http"
 	"net/url"
@@ -95,6 +96,11 @@ type Hero struct {
 	ID            int    `json:"id"`
 	Name          string `json:"name"`
 	LocalizedName string `json:"localized_name"`
+	// Только для первого импорта тегов. Новые форматы полей разбирает импортёр,
+	// чтобы изменения необязательных метаданных не прерывали сбор матчей.
+	PrimaryAttr json.RawMessage `json:"primary_attr,omitempty"`
+	AttackType  json.RawMessage `json:"attack_type,omitempty"`
+	Roles       json.RawMessage `json:"roles,omitempty"`
 }
 
 func New(cfg Config) (*Client, error) {

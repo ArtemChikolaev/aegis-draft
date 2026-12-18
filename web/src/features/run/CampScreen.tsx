@@ -470,7 +470,7 @@ function CampScreenBody({ camp, ante, snapshot, score, data, config }: CampScree
         tone: lore.has(tag) ? "lore" : "gameplay",
         active: true,
       }));
-    if (axes.attrs.includes(tags.attr)) {
+    if (tags.attr && axes.attrs.includes(tags.attr)) {
       chips.push({
         key: tags.attr,
         label: t(`heroAttr.${tags.attr}` as MessageKey),

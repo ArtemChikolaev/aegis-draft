@@ -40,9 +40,10 @@ type Config struct {
 	RequestBudget       int          // реальные HTTP attempts за запуск; cache hits бесплатны; 0 = unlimited
 	NodeBinary          string
 	SchemaValidator     string
-	EmitDomain          bool // собрать доменный датасет из OpenDota и записать в Out (S4)
-	MinEventMatches     int  // порог матчей на событие (гасит мелкий tier-1 шум); 0 = без порога
-	MaxMatchesPerLeague int  // потолок деталей на событие (Free Tier); 0 = без потолка
+	HeroMetaOut         string // необязательный снимок OpenDota /heroes для импорта тегов
+	EmitDomain          bool   // собрать доменный датасет из OpenDota и записать в Out (S4)
+	MinEventMatches     int    // порог матчей на событие (гасит мелкий tier-1 шум); 0 = без порога
+	MaxMatchesPerLeague int    // потолок деталей на событие (Free Tier); 0 = без потолка
 }
 
 // errNothingToDo — запуск без источника данных. Прежний offline-режим эмитил в Out пустой
@@ -255,6 +256,11 @@ func emitDomainDataset(ctx context.Context, od *opendota.Client, cfg Config, sna
 		len(ds.Events), len(ds.Packs), len(ds.Players), len(ds.Heroes), ds.Manifest.Formats, cfg.Out)
 	if err := emit.WriteAll(cfg.Out, ds); err != nil {
 		return fmt.Errorf("emit domain dataset: %w", err)
+	}
+	if cfg.HeroMetaOut != "" {
+		if err := artifact.WriteJSON(cfg.HeroMetaOut, heroes); err != nil {
+			return fmt.Errorf("write hero metadata: %w", err)
+		}
 	}
 	if cfg.SchemaValidator != "" {
 		log.Printf("[validate] JSON Schema → %s", cfg.Out)

@@ -66,6 +66,7 @@ Raw-кэш (`data/raw/<источник>/<sha256(URL без api_key)>.json`) —
 |---|---|---|
 | `--fetch-opendota` | `false` | источник OpenDota (обязателен) |
 | `--emit-domain` | `false` | собрать доменный датасет и записать в `--out` |
+| `--hero-meta-out` | выключен | при выгрузке сохранить поля ответа OpenDota /heroes во временный файл для разметки новых героев |
 | `--collect-window` | `false` | resumable-сбор полного окна (emit только при полных discovery+details) |
 | `--as-of` | — | UTC-дата `YYYY-MM-DD`; обязательна с `--collect-window`/`--emit-domain` |
 | `--window` | `last_2y` | окно rolling-статистики: `last_1y` \| `last_2y` \| `last_5y` |
@@ -87,6 +88,14 @@ go run ./cmd/build --fetch-opendota --emit-domain --collect-window \
 # Smoke без emit: raw + normalized/aggregate на 10 матчах, public output не меняется.
 go run ./cmd/build --fetch-opendota --match-detail-limit 10 --cache ./data/raw
 ```
+
+## Первый импорт тегов
+
+При полной выгрузке [data-refresh](../.github/workflows/data-refresh.yml) передаёт снимок из `--hero-meta-out` в [импортёр](../web/scripts/sync_hero_tags.ts). Это тот же ответ OpenDota, который дал список героев. Снимок хранится вне web/public и не входит в dataHash. При прогреве кэша без выгрузки файл не требуется.
+
+Бот добавляет только отсутствующие ID в [heroTags.v1.json](../web/src/data/heroTags.v1.json), повышает patch в [BALANCE_CONFIG_VERSION](../web/src/game/balance.ts) один раз за партию и коммитит оба файла с датасетом. При `dryRun=true` результат остаётся в рабочем каталоге раннера. Повторный запуск сохраняет все прежние записи, включая предварительные.
+
+Сводка GitHub Actions перечисляет ID с `auto: true`. Для ручной проверки сверь атрибут, дальность, лор и способности по [критериям тегов](../web/src/game/heroTags.ts). Заполни оба списка, убери auto, оставь review только при спорной классификации. При смене игровых свойств обнови версию баланса. Из web проверь `npm run test -- test/heroTags.test.ts test/syncHeroTags.test.ts`.
 
 ## Открытые вопросы
 

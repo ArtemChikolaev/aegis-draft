@@ -52,7 +52,7 @@ func TestClientTeamsLeaguesEndpoints(t *testing.T) {
 		case "/api/leagues":
 			return response(`[{"leagueid":12912,"name":"The International 2024","tier":"premium"}]`), nil
 		case "/api/heroes":
-			return response(`[{"id":1,"name":"npc_dota_hero_antimage","localized_name":"Anti-Mage"}]`), nil
+			return response(`[{"id":1,"name":"npc_dota_hero_antimage","localized_name":"Anti-Mage","primary_attr":"agi","attack_type":"Melee","roles":["Carry","Escape"]}]`), nil
 		default:
 			return notFound(), nil
 		}
@@ -77,6 +77,9 @@ func TestClientTeamsLeaguesEndpoints(t *testing.T) {
 	heroes, err := client.FetchHeroes(context.Background())
 	if err != nil || len(heroes) != 1 || heroes[0].LocalizedName != "Anti-Mage" {
 		t.Fatalf("heroes=%v err=%v", heroes, err)
+	}
+	if string(heroes[0].PrimaryAttr) != `"agi"` || string(heroes[0].AttackType) != `"Melee"` || string(heroes[0].Roles) != `["Carry","Escape"]` {
+		t.Fatal("lost OpenDota hero metadata for tag import")
 	}
 	if _, err := client.FetchTeam(context.Background(), 0); err == nil {
 		t.Fatal("expected error for invalid teamId")

@@ -84,6 +84,7 @@ jobs:
             --request-budget "$REQUEST_BUDGET" \
             --as-of "$(date -u +%F)" \
             --out ../web/public/data \
+            --hero-meta-out "$RUNNER_TEMP/hero-meta.json" \
             --schema-validator ../.claude/skills/data-contract/tools/validate_data.mjs
       - name: Save OpenDota raw cache
         if: always()
@@ -94,6 +95,8 @@ jobs:
       - name: Sanity check (непустой датасет)
         run: |
           node -e "const p=require('./web/public/data/packs.json'); if(!Array.isArray(p)||p.length===0){console.error('пустой packs.json — не коммитим');process.exit(1)}; console.log('packs:',p.length)"
+      - name: Первичная разметка новых героев
+        run: node web/scripts/sync_hero_tags.ts "$RUNNER_TEMP/hero-meta.json"
       # Форма датасета: размеры файлов, состав squadSynergy, команд на valve_legacy-событие.
       # Ловит протечку квалов внутрь leagueId (реальный TI = 16–20 команд, с квалами = 40–70)
       # и рост файлов. Для локальной проверки достаточно готовых JSON.
@@ -119,7 +122,7 @@ jobs:
         run: |
           git config user.name "aegis-data-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add web/public/data
+          git add web/public/data web/src/data/heroTags.v1.json web/src/game/balance.ts
           # manifest.builtAt меняется каждым прогоном, а dataHash покрывает только файлы данных —
           # поэтому «данные не изменились» = ничего, кроме manifest.json, не поменялось. Иначе
           # каждый день уходил бы пустой коммит с полным CI и деплоем Pages.

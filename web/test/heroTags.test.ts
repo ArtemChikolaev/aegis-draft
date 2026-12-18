@@ -11,6 +11,7 @@ import {
   heroesNeedingReview,
   taggedHeroIds,
   validateHeroTags,
+  type HeroTags,
 } from "../src/game/heroTags.ts";
 import { ITEMS } from "../src/game/items.ts";
 import { loadGameData } from "./helpers/data.ts";
@@ -28,15 +29,34 @@ describe("hero tags — валидатор курируемого файла", (
     expect(taggedHeroIds()).toHaveLength(heroIds.length);
   });
 
-  it("словари закрыты, объективный слой заполнен, gameplay-теги непусты", () => {
+  it("словари закрыты, ручные записи полны, авторазметка явно ждёт проверки", () => {
     for (const heroId of heroIds) {
       const tags = heroTags(heroId)!;
-      expect(tags.attr).toBeTruthy();
-      expect(tags.range).toBeTruthy();
-      expect(tags.play.length).toBeGreaterThan(0);
+      if (tags.auto) {
+        expect(tags.review).toBe(true);
+        expect(tags.lore).toEqual([]);
+      } else {
+        expect(tags.attr).toBeTruthy();
+        expect(tags.range).toBeTruthy();
+        expect(tags.play.length).toBeGreaterThan(0);
+        expect(tags.lore.length).toBeGreaterThan(0);
+      }
       for (const tag of tags.lore) expect(LORE_TAGS).toContain(tag);
       for (const tag of tags.play) expect(GAMEPLAY_TAGS).toContain(tag);
     }
+  });
+
+  it("review без auto не разрешает пропуски, auto не разрешает опечатки и дубликаты", () => {
+    const pending = { attr: null, range: null, play: [], lore: [], auto: true, review: true };
+    const issues = (row: unknown) => validateHeroTags([1], new Map([[1, row as HeroTags]]));
+    expect(issues(pending)).toEqual([]);
+    for (const patch of [
+      { auto: false }, { review: false }, { attr: "!" }, { range: "!" },
+      { lore: ["mortal"] }, { play: ["!"] }, { play: ["push", "push"] },
+    ]) {
+      expect(issues({ ...pending, ...patch })).not.toEqual([]);
+    }
+    expect(validateHeroTags([1], new Map())).not.toEqual([]);
   });
 
   it("каждый тег словаря реально кем-то используется", () => {
@@ -94,8 +114,9 @@ describe("hero tags — валидатор курируемого файла", (
   });
 
   it("спорные классификации помечены явно, а не выданы за факт", () => {
-    const review = heroesNeedingReview();
-    // Флаг обязан быть узким: если «на ревью» половина файла, он перестаёт что-то значить.
-    expect(review.length).toBeLessThan(0.1 * heroIds.length);
+    // У импорта своя очередь в сводке data-refresh. Лимит относится к спорным ручным решениям.
+    const manual = heroIds.filter(id => !heroTags(id)?.auto);
+    const review = heroesNeedingReview().filter(id => !heroTags(id)?.auto);
+    expect(review.length).toBeLessThan(0.1 * manual.length);
   });
 });
