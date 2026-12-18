@@ -278,5 +278,6 @@
 //   ступень (4 → 7 → 10…). Замер 300 сидов: любой платный путь до exotic давал 52–61% при цене
 //   4…36 и гейте по кривой; refined-only — select-build 35.0 → 42.3%, synergy-opt 15 → 33%.
 //   Кнопка в слоте билда, действие сима itemUpgrade (NOITEMUP=1 — A/B). Потоков RNG не трогает.
-export const BALANCE_CONFIG_VERSION = "b1.46.0";
+// b1.47.0 (2026-12-18): теги Bex & Bogg (150) для условий предметов. Теги прежних героев не менялись.
+export const BALANCE_CONFIG_VERSION = "b1.47.0";
 

@@ -128,6 +128,7 @@
     "137": { "attr": "str",       "range": "melee",  "lore": ["beast"],                   "play": ["control", "teamfight", "mobility"] },
     "138": { "attr": "int",       "range": "ranged", "lore": ["undead", "dark"],          "play": ["burst", "pickoff", "scaling"] },
     "145": { "attr": "agi",       "range": "melee",  "lore": ["beast"],                   "play": ["mobility", "pickoff", "burst"], "review": true },
+    "150": { "attr": "int",       "range": "ranged", "lore": ["dark", "celestial"],       "play": ["summon", "control", "teamfight"], "review": true },
     "155": { "attr": "universal", "range": "melee",  "lore": ["beast"],                   "play": ["control", "teamfight"], "review": true }
   }
 }
