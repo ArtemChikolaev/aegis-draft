@@ -9,6 +9,9 @@ STAMP := node_modules/.install-stamp
 .PHONY: help deps dev dev-phone dev-all
 
 help:
+	@echo "make ai-check    — проверить инструкции, адаптеры и инструменты"
+	@echo "make ai-review   — скан кода, включая новые файлы"
+	@echo "make data-check  — проверить набор для публикации"
 	@echo "make dev       — только комп:  http://localhost:$(PORT)/"
 	@echo "make dev-phone — телефон (+ комп): LAN + localhost на :$(PORT)"
 	@echo "make dev-all   — то же, что dev-phone (один сервер на оба устройства)"
@@ -36,3 +39,20 @@ dev-phone: deps ## доступ с телефона и с компа (vite --hos
 
 # Явный алиас: «и туда, и туда» = один Vite с --host, не два порта.
 dev-all: dev-phone
+
+.PHONY: ai-check ai-review data-check
+
+.venv-harness/.ready: tools/harness/requirements.txt
+	python3 -m venv .venv-harness
+	.venv-harness/bin/python -m pip install --disable-pip-version-check -r $<
+	@touch $@
+
+ai-check: .venv-harness/.ready
+	.venv-harness/bin/python -B tools/harness/validate_skills.py
+	.venv-harness/bin/python -B -m unittest discover -s tools/harness -p 'test_*.py'
+
+ai-review:
+	bash tools/harness/antipatterns_grep.sh
+
+data-check:
+	node .claude/skills/data-contract/tools/validate_data.mjs --production

@@ -11,7 +11,7 @@
 // его через `AEGIS_DATA_DIR=.mock-data` (test/helpers/data.ts). `--out public/data` — поверх
 // боевого датасета: только CI или изолированная копия дерева, где dev-серверу e2e нужен мок по /data/*.
 import { copyFileSync, existsSync, mkdirSync, readFileSync, realpathSync, writeFileSync } from "node:fs";
-import { createHash } from "node:crypto";
+import { dataHash } from "./lib/data_hash.mjs";
 import { fileURLToPath } from "node:url";
 import { dirname, join, resolve } from "node:path";
 
@@ -22,8 +22,8 @@ function outDirFromArgs(argv) {
   const index = argv.findIndex((arg) => arg === "--out" || arg.startsWith("--out="));
   if (index === -1) return join(webRoot, ".mock-data");
   const value = argv[index].startsWith("--out=") ? argv[index].slice("--out=".length) : argv[index + 1];
-  if (!value) {
-    console.error("gen:mock: --out требует каталог, например `npm run gen:mock -- --out public/data`");
+  if (!value?.trim() || value.startsWith("--")) {
+    console.error("gen:mock: --out требует каталог. Для локальной проверки запусти npm run gen:mock без аргументов (web/.mock-data).");
     process.exit(1);
   }
   return resolve(webRoot, value);
@@ -40,27 +40,6 @@ if (!existsSync(heroesTarget) || realpathSync(heroesTarget) !== realpathSync(her
 }
 const read = (f) => JSON.parse(readFileSync(join(dataDir, f), "utf8"));
 const write = (f, o) => writeFileSync(join(dataDir, f), JSON.stringify(o, null, 2) + "\n");
-const DATA_FILES = [
-  "events.json",
-  "heroes.json",
-  "packs.json",
-  "players.json",
-  "playerHeroStats.json",
-  "careerPlayerHeroStats.json",
-  "teammates.json",
-  "squadSynergy.json",
-  "eventHeroStats.json",
-  "teamSuccess.json",
-];
-const dataHash = () => {
-  const hash = createHash("sha256");
-  for (const file of DATA_FILES) {
-    hash.update(`${file}\0`);
-    hash.update(readFileSync(join(dataDir, file)));
-  }
-  return `sha256:${hash.digest("hex")}`;
-};
-
 // Дата сборки = as-of окон. UTC-полночь, календарное вычитание лет (как Go AddDate).
 const BUILT_AT = "2026-07-11T00:00:00Z";
 const AS_OF = { y: 2026, m: 7, d: 11 };
@@ -386,7 +365,7 @@ const manifest = {
   schemaVersion: 1,
   ratingModelVersion: "mock-2",
   builtAt: BUILT_AT,
-  dataHash: dataHash(),
+  dataHash: dataHash(dataDir),
   source: {
     opendota: "mock dataset — not real OpenDota data",
     liquipedia: "mock dataset — not real Liquipedia data",

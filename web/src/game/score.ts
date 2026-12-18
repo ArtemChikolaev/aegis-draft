@@ -1,6 +1,5 @@
 // Итоговый счёт команды (скилл scoring-model): Team OVR = Base + Hero Synergy + Chemistry.
-// Base приходит числом из данных (event ovr). Synergy/Chemistry считаем на клиенте из
-// сглаживание winrate — модель сглаживания меняется без пересборки данных (инвариант data-contract).
+// Base зависит от режима. Hero Synergy и Chemistry рассчитываются на клиенте по числу игр.
 import type { PackPlayer, PlayerHeroStats, SquadGroup, SquadSynergy, Teammates, GameData } from "../types/data.ts";
 import type { Candidate } from "./packs.ts";
 import { assignWithFixed, bestAssignment, synergyTotalForAssignment, type Assignment, type SignatureLookup } from "./assign.ts";
@@ -60,11 +59,7 @@ export function baseRating(players: PackPlayer[]): number {
   return players.reduce((s, p) => s + p.ovr, 0) / players.length;
 }
 
-/** Hero Synergy = СУММА отклонений сглаженного скора назначенных героев от нейтрали, в очках.
- * v1.5.0: сумма, а не среднее (как в 322-0: 5 героев складываются в ~единицы-десятки; среднее
- * давало в 5× меньше и не дотягивало до порогов great/insane). `assignment.total` = Σ сглаж.
- * winrate по назначенным героям; `assigned*0.5` — нейтральная база. Сглаживание уже учитывает
- * игры (мало игр → тянет к 0.5), поэтому «more games is better» соблюдается. */
+/** Сумма вкладов назначенных пар игрок–герой с насыщением (assign.pairScore). */
 export function heroSynergyBonus(assignment: Assignment): number {
   // total = сумма games-driven вкладов по 5 парам (см. assign.pairScore). Без игроков → 0.
   return Object.keys(assignment.byPlayer).length === 0 ? 0 : assignment.total;
@@ -181,7 +176,7 @@ export function playerHeroGames(
 }
 
 /** Строки Hero Synergy для UI — все игроки ростера, «no hero yet» если герой не назначен.
- * `displayPhs` — career-игры для подписи «N games»; scoring/assignment использует `phs` (pro window). */
+ * Режим может передать отдельную статистику `displayPhs` для подписи «N games». */
 export function heroSynergyRows(
   roster: Array<{ candidate: Candidate | null }>,
   assignment: Assignment,
@@ -239,10 +234,7 @@ export function squadChemistryRows(
   return rows.sort((a, b) => b.bonus - a.bonus || b.games - a.games);
 }
 
-// Player×hero для назначения героев и расчёта Hero Synergy: только pro window (playerHeroStats).
-// Career (/players/{id}/heroes) включает pub-матчи — смешивание давало absurd picks (support rue →
-// Terrorblade из 45 pub-игр при 0 pro). UI показывает career-игры через heroStatsForDisplay.
-// v1.5.0: event-овerlay снят; Event Rating только на Base. Point-in-time — Real Tournament (§5.9.1).
+// Для назначения и показа берём pro career, при отсутствии файла используем статистику окна.
 export function heroStatsForAssignment(data: GameData): PlayerHeroStats {
   return data.careerPlayerHeroStats ?? data.playerHeroStats;
 }

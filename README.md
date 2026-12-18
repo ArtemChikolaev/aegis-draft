@@ -47,7 +47,9 @@ The production build is an installable PWA. Once the service worker has cached t
 
 ### Development checks
 
-Run these commands in `web/`.
+From the repository root, run `make ai-check` for the [agent instructions and tools](docs/ai/PRINCIPLES.md), `make ai-review` for the code scan, and `make data-check` for the production dataset. See the [checklist by area](docs/ai/INDEX.md) and [Pages troubleshooting guide](docs/ai/deploy.md).
+
+Run the following commands in `web/`.
 
 | Command | What it checks |
 | --- | --- |

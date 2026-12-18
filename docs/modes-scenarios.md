@@ -2,8 +2,8 @@
 
 > **Статус:** бизнес-анализ, **без реализации**. Черновик 2026-07-12 по запросу продукта.
 > Раскрывает заглушку PRD §5.9.1 («Esports Manager — точные правила: отдельная спека») и
-> дожимает Real Tournament из §5.9.1 до играбельного сценария. Перед любым кодом — скилл
-> `discovery-before-code` (Правило 0) и `game-state-architecture` (mode shell ≠ RunConfig ≠ RunEngine).
+> дожимает Real Tournament из §5.9.1 до играбельного сценария. Перед изменениями проверь готовые решения в §0
+> и открой `game-state-architecture` (mode shell ≠ RunConfig ≠ RunEngine).
 >
 > Что уже есть и переиспользуем (доказательство reuse-first ниже в §0) — не изобретаем заново:
 > рейтинги игроков, реальные паки-ростеры, `TournamentEngine`, детерминизм по seed, серверные сейвы (ADR 0002).
@@ -171,4 +171,4 @@ Seed → 1 реальное событие → поле = его реальны�
 | RT-C | Real Tournament | Размер challenger-пула |
 
 > После согласования этих пунктов: обновить PRD §5.9.1 (продуктовые решения), завести атомарные задачи в
-> BACKLOG (с DoD/deps), затем `discovery-before-code` → `game-state-architecture` → реализация по срезам MVP.
+> BACKLOG (с DoD/deps), затем проверка существующих решений → `game-state-architecture` → реализация по срезам MVP.

@@ -14,24 +14,11 @@
   "hooks": {
     "PostToolUse": [
       {
-        "matcher": "Edit|Write",
+        "matcher": "Edit|Write|MultiEdit",
         "hooks": [
           {
             "type": "command",
-            "command": "bash .claude/hooks/remind_data_contract.sh"
-          },
-          {
-            "type": "command",
-            "command": "bash .claude/hooks/remind_frontend.sh"
-          }
-        ]
-      },
-      {
-        "matcher": "Bash",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "bash .claude/hooks/remind_push.sh"
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/tools/harness/edit_hint.py\""
           }
         ]
       }

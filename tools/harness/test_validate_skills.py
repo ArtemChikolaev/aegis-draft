@@ -21,8 +21,37 @@ class ValidationTests(unittest.TestCase):
         index.parent.mkdir(parents=True)
         index.write_text('[example](../../.claude/skills/example/SKILL.md)')
 
+        (self.root / 'CLAUDE.md').write_text('# Project')
+        (self.root / 'AGENTS.md').symlink_to('CLAUDE.md')
+        (index.parent / 'PRINCIPLES.md').write_text('# Maintenance')
+        (index.parent / 'skill-trigger-cases.md').write_text('| example | yes | no |')
+        (index.parent / 'deploy.md').write_text('# Deploy')
+        cursor = self.root / '.cursor/rules/aegis.mdc'
+        cursor.parent.mkdir(parents=True)
+        cursor.write_text('[rules](../../CLAUDE.md)')
+
+    def test_missing_agents(self):
+        (self.root / 'AGENTS.md').unlink()
+        self.assertTrue(any('AGENTS.md' in e for e in validate(self.root)))
+
+    def test_entry_links(self):
+        for name in ('CLAUDE.md', 'docs/ai/INDEX.md', '.cursor/rules/aegis.mdc'):
+            with self.subTest(name=name):
+                doc = self.root / name
+                original = doc.read_text()
+                doc.write_text(original + '\n[broken](missing.md)')
+                self.assertTrue(any('missing/outside' in e for e in validate(self.root)))
+                doc.write_text(original)
+
     def test_valid(self):
         self.assertEqual(validate(self.root), [])
+
+    def test_empty_instructions(self):
+        (self.root / 'CLAUDE.md').write_text('  ')
+        self.skill.write_text(self.skill.read_text().replace('# Example', ' '))
+        issues = validate(self.root)
+        self.assertTrue(any('CLAUDE.md' in e for e in issues))
+        self.assertTrue(any('body' in e for e in issues))
 
     def test_bad_metadata(self):
         for bad in ('name: different', 'name: example\nname: example', 'name: [example', 'description: ' + 'x' * 201):

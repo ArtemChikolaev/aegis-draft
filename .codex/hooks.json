@@ -2,11 +2,11 @@
   "hooks": {
     "PostToolUse": [
       {
-        "matcher": "Edit|Write",
+        "matcher": "^apply_patch$",
         "hooks": [
           {
             "type": "command",
-            "command": "bash '/Users/Shared/Coding/aegis-draft/.codex/hooks/remind_data_contract.sh'"
+            "command": "python3 \"$(git rev-parse --show-toplevel)/tools/harness/edit_hint.py\""
           }
         ]
       }

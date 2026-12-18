@@ -1,17 +1,8 @@
 #!/usr/bin/env node
 // Калибровка шкалы OVR под референс (скилл scoring-model).
 //
-// ЗАЧЕМ. normalizeByRole переводит перцентиль-ранг в очки OVR аффинно:
-//   score = CalibrationMid + (rank - 50) * CalibrationSpread
-// Ранг сам по себе шкалы не задаёт (его медиана = 50 по построению), а поле ботов турнира
-// живёт на шкале 322-0 (медиана ~84). Пока эти шкалы расходились, максимум Team Base был
-// 76.6 против медианы поля 84 — победа была невозможна арифметически (v1.4.0–v1.6.0 крутили
-// бонусы ≤11 очков и разрыв в 23 закрыть не могли).
-//
-// ЧТО ДЕЛАЕТ. Сравнивает распределение OVR наших паков с референсными и печатает константы,
-// на которые надо обновить rating.Default(). Считает Spread как отношение sd, Mid — как
-// целевое среднее. Прогонять ПОСЛЕ КАЖДОГО рефреша данных: состав пула меняет sd, а значит
-// и Spread (после фильтра квалов он уехал 0.678 → 0.606).
+// Node 24. Сверяем распределения и восстанавливаем Mid/Spread из z-оценок.
+// Верхние оценки состава не учитывают доступность паков и ход турнира.
 //
 // ЗАПУСК:
 //   node calibrate_ovr.mjs [путь/к/packs.json] [--ref URL_или_путь]
@@ -19,16 +10,22 @@
 
 import { readFileSync } from "node:fs";
 
+import { QUICK_DRAFT_FIELD as field } from "../../../../web/src/game/fieldModel.ts";
+import { Rng } from "../../../../web/src/game/rng.ts";
+
 const REF_URL = "https://322-0.app/data/packs.json";
-const BOT_FIELD_MEDIAN = 84; // sampleBotStrength в web/src/game/tournament.ts
 
 const args = process.argv.slice(2);
 const refIdx = args.indexOf("--ref");
 const refSource = refIdx >= 0 ? args[refIdx + 1] : REF_URL;
-const oursPath = args.find((a, i) => !a.startsWith("--") && i !== refIdx + 1) ?? "web/public/data/packs.json";
+const oursPath = args.find((a, i) => !a.startsWith("--") && (refIdx < 0 || i !== refIdx + 1)) ?? "web/public/data/packs.json";
+if (!refSource || refSource.startsWith("--")) throw new Error("--ref требует URL или путь к packs.json");
 
 const mean = (a) => a.reduce((s, x) => s + x, 0) / a.length;
-const sd = (a) => Math.sqrt(mean(a.map((x) => (x - mean(a)) ** 2)));
+function sd(a) {
+  const center = mean(a);
+  return Math.sqrt(mean(a.map((x) => (x - center) ** 2)));
+}
 const pct = (a, p) => [...a].sort((x, y) => x - y)[Math.floor(p * (a.length - 1))];
 
 async function loadPacks(source) {
@@ -48,28 +45,18 @@ function row(label, a) {
   return `${label.padEnd(22)} min=${f(Math.min(...a))} p50=${f(pct(a, 0.5))} p90=${f(pct(a, 0.9))} max=${f(Math.max(...a))} mean=${f(mean(a))} sd=${f(sd(a))}`;
 }
 
-// Среднее место команды с данной силой в поле из 18 (аналитически, по sampleBotStrength).
-function avgPlace(strength, samples = 20000) {
-  const bot = () => {
-    const r = Math.random();
-    if (r < 0.06) return 93 + ((Math.random() * 4) | 0);
-    if (r < 0.2) return 89 + ((Math.random() * 4) | 0);
-    if (r < 0.48) return 84 + ((Math.random() * 5) | 0);
-    if (r < 0.76) return 80 + ((Math.random() * 4) | 0);
-    return 76 + ((Math.random() * 4) | 0);
-  };
-  let total = 0;
-  for (let s = 0; s < samples / 17; s++) {
-    let above = 0;
-    for (let i = 0; i < 17; i++) if (bot() > strength) above++;
-    total += above + 1;
-  }
-  return total / (samples / 17);
-}
+// Сравнение силы с полем Quick Draft. Одна выборка для всех оценок.
+const rng = new Rng("calibrate-ovr");
+const bots = Array.from({ length: 20000 }, () =>
+  Math.round(Math.min(field.max, Math.max(field.min, rng.normal(field.mean, field.sd)))));
+const stronger = strength => 100 * bots.filter(ovr => ovr > strength).length / bots.length;
 
 const [ours, ref] = await Promise.all([loadPacks(oursPath), loadPacks(refSource)]);
 const ourOvr = ovrsOf(ours);
 const refOvr = ovrsOf(ref);
+for (const [label, values] of [[oursPath, ourOvr], [refSource, refOvr]]) {
+  if (!values.every(Number.isFinite) || !(sd(values) > 0)) throw new Error(`${label}: для калибровки нужен разброс OVR`);
+}
 
 console.log(`наши паки: ${ours.length} (${oursPath})`);
 console.log(`референс:  ${ref.length} (${refSource})\n`);
@@ -120,17 +107,14 @@ const teamShare = (packs) => {
 console.log(`  доля команды в OVR: наш ${teamShare(ours).toFixed(0)}%  vs 322-0 ${teamShare(ref).toFixed(0)}%`);
 
 console.log(`
-Куда попадает драфт (Base + ~8 за synergy/chemistry) в поле ботов (медиана ${BOT_FIELD_MEDIAN}):`);
+Куда попадает драфт (Base + ~8 за synergy/chemistry) в поле Quick Draft (mean=${field.mean}, sd=${field.sd}):`);
 const bases = basesOf(ours);
 for (const [label, p] of [["средний пак", 0.5], ["хороший (p90)", 0.9], ["отличный (p99)", 0.99], ["лучший пак", 1]]) {
   const base = pct(bases, p);
-  console.log(`  ${label.padEnd(16)} base=${(Math.round(base * 10) / 10).toString().padStart(5)} -> OVR ${(Math.round((base + 8) * 10) / 10).toString().padStart(5)} -> место ${avgPlace(base + 8).toFixed(1)}`);
+  console.log(`  ${label.padEnd(16)} base=${(Math.round(base * 10) / 10).toString().padStart(5)} -> OVR ${(Math.round((base + 8) * 10) / 10).toString().padStart(5)} -> сильнее этого состава: ${stronger(base + 8).toFixed(1)}% ботов`);
 }
 
-// ПОТОЛОК ЧЕРРИ-ПИКА — та цифра, которую видит игрок. Строки выше берут пятёрку ОДНОГО пака;
-// игра же собирает по игроку из разных, поэтому реальный максимум заметно выше «лучшего пака».
-// (На этом я один раз уже ошибся, назвав потолком лучший пак.) 322-0 здесь даёт ~105; игроки
-// собирают 102. Если наш потолок сильно ниже — верх шкалы не дотягивает.
+// Теоретическая оценка без проверки совместимости пиков и повторяющихся accountId.
 function cherryPick(packs) {
   const byRole = {};
   for (const p of packs) for (const pl of p.players) (byRole[pl.role] ??= []).push(pl.ovr);
@@ -141,12 +125,8 @@ function cherryPick(packs) {
 const ourTop = cherryPick(ours);
 const refTop = cherryPick(ref);
 console.log(`
-Потолок черри-пика (лучший по каждой роли во всём пуле — так и собирает игрок):`);
+Верхняя оценка Base по ролям во всём пуле (без ограничений драфта, условный бонус +9):`);
 for (const [label, t] of [["НАШ", ourTop], ["322-0", refTop]]) {
   if (!t) continue;
   console.log(`  ${label.padEnd(6)} ${t.five.join("/")} -> base ${(Math.round(t.base * 10) / 10).toString().padStart(5)} -> Team OVR ~${Math.round((t.base + 9) * 10) / 10}`);
 }
-console.log(`
-Здоровый расклад: средний пак ~середина, хороший ~топ-3, лучший ~1, потолок черри-пика
-близко к 322-0. Если ВСЁ упирается в 18 — шкалы разъехались, и никакой тюнинг
-synergy/chemistry этого не починит.`);

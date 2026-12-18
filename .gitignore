@@ -38,3 +38,4 @@ blob-report/
 
 # Python skill validation
 __pycache__/
+/.venv-harness/
