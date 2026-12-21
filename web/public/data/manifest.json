@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "ratingModelVersion": "v1.13.0",
-  "builtAt": "2026-12-20T11:48:36Z",
-  "dataHash": "sha256:6dd92cd6c5850b02723a5b716609b13a2974ed416f380a7b6e8dc44d6460d0de",
+  "builtAt": "2026-12-21T14:35:13Z",
+  "dataHash": "sha256:55dbdd62bb7cbb0fcb44a0c9c96bda02f74981d26d77f35b60b5e02a16caa03d",
   "source": {
     "opendota": "OpenDota API — https://www.opendota.com",
     "liquipedia": "placements/призовые/ростеры — deferred (нет доступа Liquipedia)"

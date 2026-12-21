@@ -91,7 +91,7 @@
       {
         "teamId": 8291895,
         "teamName": "Tundra Esports",
-        "games": 246
+        "games": 240
       },
       {
         "teamId": 9247354,
@@ -1330,7 +1330,7 @@
       {
         "teamId": 8291895,
         "teamName": "Tundra Esports",
-        "games": 242
+        "games": 236
       },
       {
         "teamId": 9247354,
@@ -3594,7 +3594,7 @@
       {
         "teamId": 1838315,
         "teamName": "Team Secret",
-        "games": 2
+        "games": 0
       },
       {
         "teamId": 2586976,
@@ -3880,7 +3880,7 @@
       {
         "teamId": 7119388,
         "teamName": "Team Spirit",
-        "games": 716
+        "games": 712
       },
       {
         "teamId": 7422789,
@@ -6304,7 +6304,7 @@
       {
         "teamId": 1838315,
         "teamName": "Team Secret",
-        "games": 197
+        "games": 195
       },
       {
         "teamId": 2246141,
@@ -17393,7 +17393,7 @@
       {
         "teamId": 7119388,
         "teamName": "Team Spirit",
-        "games": 475
+        "games": 471
       },
       {
         "teamId": 9467224,
@@ -18332,7 +18332,7 @@
       {
         "teamId": 7119388,
         "teamName": "Team Spirit",
-        "games": 879
+        "games": 875
       },
       {
         "teamId": 8145157,
@@ -18936,7 +18936,7 @@
       {
         "teamId": 7119388,
         "teamName": "Team Spirit",
-        "games": 940
+        "games": 936
       },
       {
         "teamId": 7654561,
@@ -21888,7 +21888,7 @@
       {
         "teamId": 7119388,
         "teamName": "Team Spirit",
-        "games": 152
+        "games": 148
       },
       {
         "teamId": 7750343,
@@ -24097,7 +24097,7 @@
       {
         "teamId": 1838315,
         "teamName": "Team Secret",
-        "games": 2
+        "games": 0
       },
       {
         "teamId": 3326875,
@@ -24642,7 +24642,7 @@
       {
         "teamId": 8291895,
         "teamName": "Tundra Esports",
-        "games": 700
+        "games": 694
       },
       {
         "teamId": 10150413,
@@ -25432,8 +25432,8 @@
     "primaryRole": "mid",
     "rolesPlayed": [
       "mid",
-      "support",
       "offlane",
+      "support",
       "safelane"
     ],
     "teams": [
@@ -25504,7 +25504,7 @@
       {
         "teamId": 8291895,
         "teamName": "Tundra Esports",
-        "games": 11
+        "games": 5
       }
     ]
   },
@@ -26440,7 +26440,7 @@
       {
         "teamId": 1838315,
         "teamName": "Team Secret",
-        "games": 441
+        "games": 439
       },
       {
         "teamId": 9498970,
@@ -27400,7 +27400,7 @@
       {
         "teamId": 1838315,
         "teamName": "Team Secret",
-        "games": 216
+        "games": 214
       },
       {
         "teamId": 2276247,
@@ -30857,7 +30857,7 @@
       {
         "teamId": 8291895,
         "teamName": "Tundra Esports",
-        "games": 230
+        "games": 224
       },
       {
         "teamId": 9247354,

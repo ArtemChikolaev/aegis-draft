@@ -851,9 +851,9 @@
   },
   "1838315": {
     "last_5y": {
-      "successScore": 37.34,
-      "games": 168,
-      "winrate": 0.494
+      "successScore": 37.8,
+      "games": 166,
+      "winrate": 0.5
     },
     "valve_legacy": {
       "successScore": 54.52,
@@ -984,9 +984,9 @@
   },
   "2586976": {
     "last_1y": {
-      "successScore": 29.75,
-      "games": 129,
-      "winrate": 0.4031
+      "successScore": 29.9,
+      "games": 126,
+      "winrate": 0.4048
     },
     "last_2y": {
       "successScore": 29.02,
@@ -1534,9 +1534,9 @@
   },
   "7119388": {
     "last_1y": {
-      "successScore": 41.09,
-      "games": 234,
-      "winrate": 0.5598
+      "successScore": 41.45,
+      "games": 232,
+      "winrate": 0.5647
     },
     "last_2y": {
       "successScore": 44.43,
@@ -1544,9 +1544,9 @@
       "winrate": 0.6129
     },
     "last_5y": {
-      "successScore": 45.52,
-      "games": 949,
-      "winrate": 0.5933
+      "successScore": 45.65,
+      "games": 945,
+      "winrate": 0.5947
     },
     "valve_legacy": {
       "successScore": 57.71,
@@ -1870,9 +1870,9 @@
   },
   "8261500": {
     "last_1y": {
-      "successScore": 33.66,
-      "games": 209,
-      "winrate": 0.4689
+      "successScore": 33.98,
+      "games": 207,
+      "winrate": 0.4734
     },
     "last_2y": {
       "successScore": 36.63,
@@ -1909,9 +1909,9 @@
       "winrate": 0.5809
     },
     "last_5y": {
-      "successScore": 44.07,
-      "games": 865,
-      "winrate": 0.5757
+      "successScore": 43.96,
+      "games": 859,
+      "winrate": 0.5739
     },
     "valve_legacy": {
       "successScore": 58.38,
@@ -2434,9 +2434,9 @@
   },
   "9572001": {
     "last_1y": {
-      "successScore": 44.07,
-      "games": 148,
-      "winrate": 0.5946
+      "successScore": 43.65,
+      "games": 143,
+      "winrate": 0.5874
     },
     "last_2y": {
       "successScore": 47.5,
@@ -2685,9 +2685,9 @@
   },
   "9823272": {
     "last_1y": {
-      "successScore": 47.68,
-      "games": 254,
-      "winrate": 0.6575
+      "successScore": 47.51,
+      "games": 252,
+      "winrate": 0.6548
     },
     "last_2y": {
       "successScore": 44.52,
