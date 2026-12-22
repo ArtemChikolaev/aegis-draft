@@ -62936,7 +62936,6 @@
     "tag": "NAVI",
     "logoUrl": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/36.png",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -63013,7 +63012,6 @@
     "tag": "Liquid",
     "logoUrl": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2163.png",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -63090,7 +63088,6 @@
     "tag": "OG",
     "logoUrl": "https://steamcdn-a.akamaihd.net/apps/dota2/images/team_logos/2586976.png",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -63167,7 +63164,6 @@
     "tag": "TSpirit",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/1839179120711951766/CD7E0885CB527334205CC7885E9C101B7BC17702/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -63244,7 +63240,6 @@
     "tag": "NGX",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/1827894588975105240/421C0D8318D71D5DD31FD08A7933AB622AE26590/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -63321,7 +63316,6 @@
     "tag": "BETBOOM",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/9995426432403529725/51E13136D4CCC8C7D8062861541A1D13B8ED87E0/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -63398,7 +63392,6 @@
     "tag": "XG",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/2402194226059610590/E3CF4B6C4B2CFB974A9B415141E4A37317AD4D80/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -63475,7 +63468,6 @@
     "tag": "Tundra",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/2031716132171967904/07B168B8063D9B22CDAD53AB421ECAF3D4B2E07E/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -63552,7 +63544,6 @@
     "tag": "FLCN",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/2314350571781870059/2B5C9FE9BA0A2DC303A13261444532AA08352843/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -63629,7 +63620,6 @@
     "tag": "enj",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/14410915104676115574/85F6E2C9BBB26A11B37E55AF05BE507E94B06863/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -63706,7 +63696,6 @@
     "tag": "HEROIC",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/2471984170520125054/B066431AF4D322D300DD5180CEC8F6BA0E85A7F5/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -63783,7 +63772,6 @@
     "tag": "MOUZ",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/14936784213521439739/3EA33A8516BDE538B7963F044CD1B7AB4B0BB60D/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -63860,7 +63848,6 @@
     "tag": "YB",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/18179376480673513766/A3EDE6125A651D94E1DAAF0F3361ACEB9FB858C4/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -63937,7 +63924,6 @@
     "tag": "Aurora",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/12718684494192239317/812E31EF22D232EFE1F1F147940F3D3BEE55D40D/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -64014,7 +64000,6 @@
     "tag": "VSN",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/10380389074903512947/5D074799695A862D17D4205285315FE20399B28D/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -64091,7 +64076,6 @@
     "tag": "TT",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -64168,7 +64152,6 @@
     "tag": "NMSS",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/16578975333650734744/040492179D9E0E83DA0559848D88CFC17A1EFCAC/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -64321,7 +64304,6 @@
     "tag": "TY",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/17599312477106395083/DEE09659361BE8BDB1438FCFE6BF03C8B62A45F9/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -64398,7 +64380,6 @@
     "tag": "PIPS4",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/14017836316804902173/6D59207DB4CBE46D79B9C5007FCD5802858DB860/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -64475,7 +64456,6 @@
     "tag": "VP",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/13061694558372404982/7AC363D410AC6F2F4B016EE7D73B7C266D0113F9/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -64552,7 +64532,6 @@
     "tag": "GL",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/13245379764580870318/1048428BEFAC87EC1C64E15706A4758A173B5BFB/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -68477,7 +68456,6 @@
     "tag": "PIPS4",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/14017836316804902173/6D59207DB4CBE46D79B9C5007FCD5802858DB860/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],
@@ -80796,7 +80774,6 @@
     "tag": "TT",
     "logoUrl": "https://cdn.steamusercontent.com/ugc/12094940740270677482/9AD05F0A80A562EE4A833375BF1783B52B3D4C30/",
     "formats": [
-      "last_1y",
       "last_2y",
       "last_5y"
     ],

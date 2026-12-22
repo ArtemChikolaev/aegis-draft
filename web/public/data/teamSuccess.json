@@ -1534,9 +1534,9 @@
   },
   "7119388": {
     "last_1y": {
-      "successScore": 41.45,
-      "games": 232,
-      "winrate": 0.5647
+      "successScore": 41.62,
+      "games": 226,
+      "winrate": 0.5664
     },
     "last_2y": {
       "successScore": 44.43,
@@ -2434,9 +2434,9 @@
   },
   "9572001": {
     "last_1y": {
-      "successScore": 43.65,
-      "games": 143,
-      "winrate": 0.5874
+      "successScore": 44.27,
+      "games": 141,
+      "winrate": 0.5957
     },
     "last_2y": {
       "successScore": 47.5,
@@ -2685,9 +2685,9 @@
   },
   "9823272": {
     "last_1y": {
-      "successScore": 47.51,
-      "games": 252,
-      "winrate": 0.6548
+      "successScore": 47.42,
+      "games": 248,
+      "winrate": 0.6532
     },
     "last_2y": {
       "successScore": 44.52,
